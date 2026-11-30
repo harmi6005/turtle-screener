@@ -175,6 +175,6 @@ MRNA,MRNA,System2(중장기),확정,False,False,False,True,247.9,254.48,179.53,0
 ECL,ECL,System2(중장기),확정,False,False,False,True,304.68,310.0,275.8,0.993,5.88,,311.31
 LYV,LYV,System1(단기),확정,False,False,False,True,178.87,181.09,169.07,0.993,3.84,,181.93
 AVY,AVY,System2(중장기),확정,False,False,False,True,185.48,187.43,164.1,0.996,3.84,,187.48
-MDT,MDT,System2(중장기),확정,False,False,False,True,99.2,99.48,85.43,0.998,2.39,,99.81
+MDT,MDT,System2(중장기),확정이탈,False,False,False,True,99.2,99.48,85.43,0.998,2.39,,99.81
 MSCI,MSCI,System2(중장기),확정,False,False,False,True,637.53,640.55,549.18,0.995,13.58,,641.89
 BF-B,BF-B,System2(중장기),확정,False,False,False,True,29.82,30.2,25.69,0.993,0.79,,30.22
