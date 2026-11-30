@@ -24,8 +24,8 @@ BDX,BDX,System1(단기),탈락,False,False,False,True,221.18,222.78,211.32,0.994
 BDX,BDX,System2(중장기),탈락,False,False,False,True,221.18,222.78,194.53,0.994,4.85,,
 BBY,BBY,System1(단기),탈락,False,False,False,True,105.79,106.83,96.0,0.992,4.29,,
 BBY,BBY,System2(중장기),탈락,False,False,False,True,105.79,106.83,93.18,0.992,4.29,,
-TECH,TECH,System1(단기),관심,False,False,False,True,72.82,72.89,72.59,0.999,0.13,,
-TECH,TECH,System2(중장기),관심,False,False,False,True,72.82,72.89,72.55,0.999,0.13,,
+TECH,TECH,System1(단기),확정,False,False,False,True,72.82,72.89,72.59,0.999,0.13,,72.89
+TECH,TECH,System2(중장기),확정,False,False,False,True,72.82,72.89,72.55,0.999,0.13,,72.89
 BRO,BRO,System1(단기),탈락,False,False,False,True,78.46,78.88,70.52,0.996,2.29,,
 BRO,BRO,System2(중장기),탈락,False,False,False,True,78.46,78.88,66.37,0.996,2.29,,
 CHRW,CHRW,System1(단기),탈락,True,True,False,False,145.85,145.49,132.23,1.008,4.89,,
