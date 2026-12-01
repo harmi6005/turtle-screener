@@ -144,7 +144,7 @@ DOC,DOC,System1(단기),확정,True,True,False,False,20.71,20.7,19.01,1.007,0.51
 DOC,DOC,System2(중장기),확정,True,True,False,False,20.71,20.7,18.25,1.007,0.51,,20.71
 MGM,MGM,System1(단기),확정,True,True,False,False,34.64,34.57,32.26,1.013,1.17,,34.65
 VZ,VZ,System1(단기),확정,True,True,False,False,47.19,47.15,45.08,1.006,1.04,,47.17
-HRL,HRL,System1(단기),확정,False,False,False,True,22.94,23.22,21.68,0.991,0.58,,23.32
+HRL,HRL,System1(단기),확정이탈,False,False,False,True,22.94,23.22,21.68,0.991,0.58,,23.32
 HRL,HRL,System2(중장기),확정,False,False,False,True,22.94,23.22,20.46,0.991,0.58,,23.32
 CHTR,CHTR,System1(단기),확정,True,True,False,False,140.23,139.77,110.58,1.02,6.82,,139.81
 APP,APP,System2(중장기),확정,True,True,False,False,415.79,413.88,225.19,1.012,21.14,,415.33
