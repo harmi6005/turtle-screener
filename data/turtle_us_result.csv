@@ -190,7 +190,7 @@ UHS,UHS,System2(중장기),청산,False,False,True,False,172.48,204.53,174.07,0.
 VRSN,VRSN,System1(단기),관심,False,False,False,True,327.61,338.28,302.82,0.99,8.57,,
 VRSN,VRSN,System2(중장기),관심,False,False,False,True,327.61,338.28,299.0,0.99,8.57,,
 VZ,VZ,System1(단기),관심,False,False,False,True,47.69,48.02,45.08,0.994,0.95,,
-VST,VST,System1(단기),관심,False,False,False,True,135.44,136.73,114.85,0.997,6.44,,
+VST,VST,System1(단기),확정,False,False,False,True,135.44,136.73,114.85,0.997,6.44,,136.87
 DIS,DIS,System1(단기),관심,False,False,False,True,130.07,131.64,116.65,0.995,3.19,,
 DIS,DIS,System2(중장기),관심,False,False,False,True,130.07,131.64,113.79,0.995,3.19,,
 WAT,WAT,System1(단기),관심,False,False,False,True,482.68,485.52,437.54,0.996,14.51,,
