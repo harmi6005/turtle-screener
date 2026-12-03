@@ -145,7 +145,7 @@ DOC,DOC,System2(중장기),확정,True,True,False,False,20.71,20.7,18.25,1.007,0
 MGM,MGM,System1(단기),확정,True,True,False,False,34.64,34.57,32.26,1.013,1.17,,34.65
 VZ,VZ,System1(단기),확정,True,True,False,False,47.19,47.15,45.08,1.006,1.04,,47.17
 HRL,HRL,System1(단기),확정이탈,False,False,False,True,22.94,23.22,21.68,0.991,0.58,,23.32
-HRL,HRL,System2(중장기),확정,False,False,False,True,22.94,23.22,20.46,0.991,0.58,,23.32
+HRL,HRL,System2(중장기),확정이탈,False,False,False,True,22.94,23.22,20.46,0.991,0.58,,23.32
 CHTR,CHTR,System1(단기),확정,True,True,False,False,140.23,139.77,110.58,1.02,6.82,,139.81
 APP,APP,System2(중장기),확정,True,True,False,False,415.79,413.88,225.19,1.012,21.14,,415.33
 NI,NI,System1(단기),확정,False,False,False,True,46.01,46.15,43.66,0.999,0.83,,46.15
@@ -159,12 +159,12 @@ FERG,FERG,System1(단기),확정,False,False,False,True,261.28,265.29,227.21,0.9
 FERG,FERG,System2(중장기),확정,False,False,False,True,261.28,265.29,217.87,0.994,7.98,,265.66
 VTRS,VTRS,System1(단기),확정,False,False,False,True,19.7,19.96,17.86,0.992,0.54,,19.96
 VTRS,VTRS,System2(중장기),확정,False,False,False,True,19.7,19.96,17.19,0.992,0.54,,19.96
-ALL,ALL,System1(단기),확정,True,True,False,False,271.56,270.69,249.21,1.038,6.19,,271.89
+ALL,ALL,System1(단기),확정이탈,True,True,False,False,271.56,270.69,249.21,1.038,6.19,,271.89
 ALL,ALL,System2(중장기),확정,True,True,False,False,271.56,270.69,224.75,1.038,6.19,,271.89
 TYL,TYL,System2(중장기),확정,True,True,False,False,426.44,425.75,324.7,1.027,15.16,,426.0
 VRSK,VRSK,System2(중장기),확정,True,True,False,False,205.18,204.19,169.39,1.06,7.51,,204.96
-AFL,AFL,System1(단기),확정,False,False,False,True,124.72,125.69,120.0,0.999,2.19,,125.69
-AFL,AFL,System2(중장기),확정,False,False,False,True,124.72,125.69,112.47,0.999,2.19,,125.69
+AFL,AFL,System1(단기),확정이탈,False,False,False,True,124.72,125.69,120.0,0.999,2.19,,125.69
+AFL,AFL,System2(중장기),확정이탈,False,False,False,True,124.72,125.69,112.47,0.999,2.19,,125.69
 LNT,LNT,System2(중장기),확정,True,True,False,False,73.64,73.38,64.37,1.006,1.33,,73.54
 ACGL,ACGL,System1(단기),확정이탈,False,False,False,True,109.63,110.26,98.78,0.997,2.32,,110.29
 ACGL,ACGL,System2(중장기),확정이탈,False,False,False,True,109.63,110.26,94.2,0.997,2.32,,110.29
