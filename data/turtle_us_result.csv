@@ -126,7 +126,7 @@ LEN,LEN,System1(단기),청산,False,False,True,False,78.54,95.22,79.01,0.836,3.
 LEN,LEN,System2(중장기),청산,False,False,True,False,78.54,95.22,79.01,0.836,3.19,,
 LIN,LIN,System1(단기),관심,False,False,False,True,529.13,533.94,500.26,0.991,9.81,,
 LIN,LIN,System2(중장기),관심,False,False,False,True,529.13,533.94,500.26,0.991,9.81,,
-LMT,LMT,System1(단기),관심,False,False,False,True,611.93,616.69,559.89,0.996,15.73,,
+LMT,LMT,System1(단기),탈락,False,False,False,True,611.93,616.69,559.89,0.996,15.73,,
 L,L,System1(단기),청산,False,False,True,False,107.63,114.45,108.68,0.949,1.81,,
 LOW,LOW,System1(단기),관심,False,False,False,True,238.5,239.45,211.0,0.999,6.31,,
 LOW,LOW,System2(중장기),관심,False,False,False,True,238.5,239.45,211.0,0.999,6.31,,
@@ -229,7 +229,7 @@ APP,APP,System2(중장기),확정,True,True,False,False,415.79,413.88,225.19,1.0
 NI,NI,System1(단기),확정,False,False,False,True,46.01,46.15,43.66,0.999,0.83,,46.15
 NI,NI,System2(중장기),확정,False,False,False,True,46.01,46.15,41.39,0.999,0.83,,46.15
 JNJ,JNJ,System2(중장기),확정,True,True,False,False,284.64,283.25,251.5,1.01,6.96,,284.22
-STE,STE,System1(단기),확정,False,False,False,True,253.62,259.25,225.65,0.995,6.69,,259.6
+STE,STE,System1(단기),확정이탈,False,False,False,True,253.62,259.25,225.65,0.995,6.69,,259.6
 STE,STE,System2(중장기),확정,False,False,False,True,253.62,259.25,219.0,0.995,6.69,,259.6
 FERG,FERG,System1(단기),확정,False,False,False,True,261.28,265.29,227.21,0.994,7.98,,265.66
 FERG,FERG,System2(중장기),확정,False,False,False,True,261.28,265.29,217.87,0.994,7.98,,265.66
