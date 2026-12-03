@@ -63,8 +63,8 @@ EBAY,EBAY,System2(중장기),청산,False,False,True,False,104.56,127.74,106.61,
 EIX,EIX,System1(단기),확정,True,True,False,False,64.39,64.09,61.23,1.007,1.38,,64.33
 EIX,EIX,System2(중장기),확정,True,True,False,False,64.39,64.09,59.24,1.007,1.38,,64.33
 EME,EME,System1(단기),확정,True,True,False,False,698.68,696.01,600.02,1.004,29.33,,698.85
-EMR,EMR,System1(단기),관심,False,False,False,True,169.85,171.39,150.04,0.993,5.72,,
-EMR,EMR,System2(중장기),관심,False,False,False,True,169.85,171.39,150.04,0.993,5.72,,
+EMR,EMR,System1(단기),확정,False,False,False,True,169.85,171.39,150.04,0.993,5.72,,171.8
+EMR,EMR,System2(중장기),확정,False,False,False,True,169.85,171.39,150.04,0.993,5.72,,171.8
 ETR,ETR,System1(단기),관심,False,False,False,True,111.52,112.3,103.98,0.994,2.13,,
 ETR,ETR,System2(중장기),관심,False,False,False,True,111.52,112.3,103.98,0.994,2.13,,
 EFX,EFX,System1(단기),청산,False,False,True,False,176.09,196.4,175.11,0.904,5.4,,
@@ -149,7 +149,7 @@ NOC,NOC,System2(중장기),확정,True,True,False,False,573.96,573.02,508.06,1.0
 NRG,NRG,System1(단기),확정,False,False,False,True,103.62,104.0,86.75,0.997,4.94,,104.33
 NXPI,NXPI,System1(단기),확정,True,True,False,False,275.11,274.21,227.09,1.004,14.26,,275.18
 NXPI,NXPI,System2(중장기),확정,True,True,False,False,275.11,274.21,227.09,1.004,14.26,,275.18
-PLTR,PLTR,System1(단기),관심,False,False,False,True,182.76,184.36,142.28,0.999,9.26,,
+PLTR,PLTR,System1(단기),확정,False,False,False,True,182.76,184.36,142.28,0.999,9.26,,184.45
 PCG,PCG,System1(단기),관심,False,False,False,True,14.61,14.74,13.36,0.995,0.34,,
 PCG,PCG,System2(중장기),관심,False,False,False,True,14.61,14.74,12.85,0.995,0.34,,
 PG,PG,System1(단기),관심,False,False,False,True,174.18,174.56,166.89,0.999,2.88,,
