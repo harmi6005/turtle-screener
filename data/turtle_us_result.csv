@@ -205,8 +205,8 @@ WSM,WSM,System1(단기),청산,False,False,True,False,191.53,274.45,191.95,0.707
 WSM,WSM,System2(중장기),청산,False,False,True,False,191.53,274.45,191.95,0.707,10.69,,
 WDAY,WDAY,System1(단기),청산,False,False,True,False,166.75,208.74,169.85,0.824,7.76,,
 WDAY,WDAY,System2(중장기),청산,False,False,True,False,166.75,212.91,169.85,0.808,7.76,,
-XEL,XEL,System1(단기),관심,False,False,False,True,82.36,82.53,79.06,0.999,1.25,,
-XEL,XEL,System2(중장기),관심,False,False,False,True,82.36,82.53,78.28,0.999,1.25,,
+XEL,XEL,System1(단기),탈락,False,False,False,True,82.36,82.53,79.06,0.999,1.25,,
+XEL,XEL,System2(중장기),탈락,False,False,False,True,82.36,82.53,78.28,0.999,1.25,,
 ZTS,ZTS,System1(단기),청산,False,False,True,False,77.36,89.29,77.93,0.87,2.75,,
 ZTS,ZTS,System2(중장기),청산,False,False,True,False,77.36,89.29,77.93,0.87,2.75,,
 ADP,ADP,System1(단기),확정,False,False,False,True,317.29,319.58,298.62,0.996,6.88,,319.9
