@@ -152,8 +152,8 @@ NXPI,NXPI,System2(중장기),확정,True,True,False,False,275.11,274.21,227.09,1
 PLTR,PLTR,System1(단기),확정,False,False,False,True,182.76,184.36,142.28,0.999,9.26,,184.45
 PCG,PCG,System1(단기),관심,False,False,False,True,14.61,14.74,13.36,0.995,0.34,,
 PCG,PCG,System2(중장기),관심,False,False,False,True,14.61,14.74,12.85,0.995,0.34,,
-PG,PG,System1(단기),관심,False,False,False,True,174.18,174.56,166.89,0.999,2.88,,
-PG,PG,System2(중장기),관심,False,False,False,True,174.18,174.56,162.13,0.999,2.88,,
+PG,PG,System1(단기),확정,False,False,False,True,174.18,174.56,166.89,0.999,2.88,,174.67
+PG,PG,System2(중장기),확정,False,False,False,True,174.18,174.56,162.13,0.999,2.88,,174.67
 PTC,PTC,System1(단기),관심,False,False,False,True,196.6,197.08,194.76,0.999,0.93,,
 PTC,PTC,System2(중장기),관심,False,False,False,True,196.6,197.08,194.07,0.999,0.93,,
 PEG,PEG,System1(단기),확정,True,True,False,False,76.93,76.87,73.36,1.004,1.23,,76.89
