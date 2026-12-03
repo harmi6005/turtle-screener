@@ -56,8 +56,8 @@ DTE,DTE,System1(단기),관심,False,False,False,True,139.32,141.3,134.88,0.99,2
 DTE,DTE,System2(중장기),관심,False,False,False,True,139.32,141.3,130.64,0.99,2.45,,
 DUK,DUK,System1(단기),관심,False,False,False,True,131.18,132.87,127.31,0.991,2.09,,
 DUK,DUK,System2(중장기),관심,False,False,False,True,131.18,132.87,125.65,0.991,2.09,,
-DD,DD,System1(단기),관심,False,False,False,True,157.52,158.87,144.14,0.992,4.54,,
-DD,DD,System2(중장기),관심,False,False,False,True,157.52,158.87,143.49,0.992,4.54,,
+DD,DD,System1(단기),확정,False,False,False,True,157.52,158.87,144.14,0.992,4.54,,159.04
+DD,DD,System2(중장기),확정,False,False,False,True,157.52,158.87,143.49,0.992,4.54,,159.04
 EBAY,EBAY,System1(단기),청산,False,False,True,False,104.56,127.74,106.61,0.847,3.94,,
 EBAY,EBAY,System2(중장기),청산,False,False,True,False,104.56,127.74,106.61,0.847,3.94,,
 EIX,EIX,System1(단기),확정,True,True,False,False,64.39,64.09,61.23,1.007,1.38,,64.33
