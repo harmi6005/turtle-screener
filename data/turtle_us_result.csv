@@ -146,7 +146,7 @@ NDAQ,NDAQ,System2(중장기),관심,False,False,False,True,111.67,113.63,102.61,
 NDSN,NDSN,System1(단기),확정,True,True,False,False,339.04,337.53,305.83,1.004,8.77,,338.25
 NDSN,NDSN,System2(중장기),확정,True,True,False,False,339.04,338.18,305.83,1.003,8.77,,338.25
 NOC,NOC,System2(중장기),확정,True,True,False,False,573.96,573.02,508.06,1.002,13.78,,573.51
-NRG,NRG,System1(단기),관심,False,False,False,True,103.62,104.0,86.75,0.997,4.94,,
+NRG,NRG,System1(단기),확정,False,False,False,True,103.62,104.0,86.75,0.997,4.94,,104.33
 NXPI,NXPI,System1(단기),확정,True,True,False,False,275.11,274.21,227.09,1.004,14.26,,275.18
 NXPI,NXPI,System2(중장기),확정,True,True,False,False,275.11,274.21,227.09,1.004,14.26,,275.18
 PLTR,PLTR,System1(단기),관심,False,False,False,True,182.76,184.36,142.28,0.999,9.26,,
