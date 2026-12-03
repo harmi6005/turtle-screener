@@ -96,8 +96,8 @@ GDDY,GDDY,System2(중장기),청산,False,False,True,False,98.74,123.29,98.23,0.
 HIG,HIG,System1(단기),청산,False,False,True,False,133.38,140.64,133.65,0.959,2.62,,
 HCA,HCA,System1(단기),청산,False,False,True,False,453.98,521.48,454.82,0.88,15.42,,
 HCA,HCA,System2(중장기),청산,False,False,True,False,453.98,521.48,454.82,0.88,15.42,,
-HON,HON,System1(단기),관심,False,False,False,True,235.33,237.48,211.58,0.992,7.06,,
-HON,HON,System2(중장기),관심,False,False,False,True,235.33,237.48,211.28,0.992,7.06,,
+HON,HON,System1(단기),탈락,False,False,False,True,235.33,237.48,211.58,0.992,7.06,,
+HON,HON,System2(중장기),탈락,False,False,False,True,235.33,237.48,211.28,0.992,7.06,,
 HRL,HRL,System1(단기),청산,False,False,True,False,18.75,23.94,21.7,0.835,0.78,,
 HRL,HRL,System2(중장기),청산,False,False,True,False,18.75,23.94,21.63,0.835,0.78,,
 HWM,HWM,System1(단기),확정,False,False,False,True,230.56,230.86,203.0,0.999,8.09,,231.03
