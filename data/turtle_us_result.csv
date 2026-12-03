@@ -84,7 +84,7 @@ FTV,FTV,System1(단기),관심,False,False,False,True,68.03,68.87,63.82,0.992,1.
 FTV,FTV,System2(중장기),관심,False,False,False,True,68.03,68.87,63.82,0.992,1.51,,
 GNRC,GNRC,System1(단기),탈락,False,False,False,True,236.48,236.53,187.05,1.0,12.33,,
 GNRC,GNRC,System2(중장기),탈락,False,False,False,True,236.48,236.53,168.79,1.0,12.33,,
-GD,GD,System1(단기),관심,False,False,False,True,373.47,374.39,340.69,0.999,7.64,,
+GD,GD,System1(단기),확정,False,False,False,True,373.47,374.39,340.69,0.999,7.64,,374.66
 GIS,GIS,System1(단기),청산,False,False,True,False,32.81,37.02,33.15,0.903,1.15,,
 GIS,GIS,System2(중장기),청산,False,False,True,False,32.81,37.02,33.15,0.903,1.15,,
 GPC,GPC,System1(단기),청산,False,False,True,False,121.19,129.84,117.31,0.941,3.63,,
