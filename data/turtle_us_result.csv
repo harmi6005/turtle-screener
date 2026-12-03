@@ -178,8 +178,8 @@ SYF,SYF,System2(중장기),청산,False,False,True,False,66.14,77.41,65.75,0.859
 TRGP,TRGP,System1(단기),관심,False,False,False,True,307.55,311.69,272.98,0.991,10.19,,
 TGT,TGT,System1(단기),탈락,True,True,False,False,177.57,176.73,159.95,1.005,5.76,,
 TGT,TGT,System2(중장기),탈락,True,True,False,False,177.57,176.73,153.71,1.005,5.76,,
-TSLA,TSLA,System1(단기),관심,False,False,False,True,425.27,427.86,344.33,0.997,19.96,,
-TSLA,TSLA,System2(중장기),관심,False,False,False,True,425.27,427.86,338.15,0.997,19.96,,
+TSLA,TSLA,System1(단기),확정,False,False,False,True,425.27,427.86,344.33,0.997,19.96,,429.08
+TSLA,TSLA,System2(중장기),확정,False,False,False,True,425.27,427.86,338.15,0.997,19.96,,429.08
 TKO,TKO,System1(단기),관심,False,False,False,True,203.13,205.67,177.56,0.992,6.82,,
 TKO,TKO,System2(중장기),관심,False,False,False,True,203.13,205.67,177.56,0.992,6.82,,
 TSCO,TSCO,System1(단기),청산,False,False,True,False,37.54,40.53,37.28,0.93,1.33,,
