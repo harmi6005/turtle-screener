@@ -82,8 +82,8 @@ FISV,FISV,System1(단기),청산,False,False,True,False,54.74,65.27,55.66,0.852,
 FISV,FISV,System2(중장기),청산,False,False,True,False,54.74,65.27,55.66,0.852,2.26,,
 FTV,FTV,System1(단기),관심,False,False,False,True,68.03,68.87,63.82,0.992,1.51,,
 FTV,FTV,System2(중장기),관심,False,False,False,True,68.03,68.87,63.82,0.992,1.51,,
-GNRC,GNRC,System1(단기),관심,False,False,False,True,236.48,236.53,187.05,1.0,12.33,,
-GNRC,GNRC,System2(중장기),관심,False,False,False,True,236.48,236.53,168.79,1.0,12.33,,
+GNRC,GNRC,System1(단기),탈락,False,False,False,True,236.48,236.53,187.05,1.0,12.33,,
+GNRC,GNRC,System2(중장기),탈락,False,False,False,True,236.48,236.53,168.79,1.0,12.33,,
 GD,GD,System1(단기),관심,False,False,False,True,373.47,374.39,340.69,0.999,7.64,,
 GIS,GIS,System1(단기),청산,False,False,True,False,32.81,37.02,33.15,0.903,1.15,,
 GIS,GIS,System2(중장기),청산,False,False,True,False,32.81,37.02,33.15,0.903,1.15,,
@@ -228,7 +228,7 @@ CHTR,CHTR,System1(단기),확정,True,True,False,False,140.23,139.77,110.58,1.02
 APP,APP,System2(중장기),확정,True,True,False,False,415.79,413.88,225.19,1.012,21.14,,415.33
 NI,NI,System1(단기),확정,False,False,False,True,46.01,46.15,43.66,0.999,0.83,,46.15
 NI,NI,System2(중장기),확정,False,False,False,True,46.01,46.15,41.39,0.999,0.83,,46.15
-JNJ,JNJ,System2(중장기),확정,True,True,False,False,284.64,283.25,251.5,1.01,6.96,,284.22
+JNJ,JNJ,System2(중장기),확정이탈,True,True,False,False,284.64,283.25,251.5,1.01,6.96,,284.22
 STE,STE,System1(단기),확정이탈,False,False,False,True,253.62,259.25,225.65,0.995,6.69,,259.6
 STE,STE,System2(중장기),확정,False,False,False,True,253.62,259.25,219.0,0.995,6.69,,259.6
 FERG,FERG,System1(단기),확정,False,False,False,True,261.28,265.29,227.21,0.994,7.98,,265.66
