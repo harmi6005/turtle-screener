@@ -1,7 +1,7 @@
 ﻿code,name,system,signal,entry_signal,fresh_entry_signal,exit_signal,watch_signal,close,n_high,n_low,n_high_ratio,atr,high,entry_price
 000150,두산,System1(단기),탈락,True,True,False,False,757000.0,755000.0,494000.0,1.032,71250.0,,
 000040,다이나맥,System1(단기),관심,False,False,False,True,1176.0,1200.0,982.0,0.998,70.25,,
-000120,CJ대한통운,System1(단기),관심,False,False,False,True,71000.0,72400.0,67300.0,0.999,2220.0,,
+000120,CJ대한통운,System1(단기),탈락,False,False,False,True,71000.0,72400.0,67300.0,0.999,2220.0,,
 000050,경방,System1(단기),관심,False,False,False,True,7760.0,7850.0,7060.0,0.991,253.0,,
 000070,삼양홀딩스,System1(단기),관심,False,False,False,True,54400.0,55100.0,47550.0,0.998,1312.5,,
 000430,대원강업,System1(단기),관심,False,False,False,True,4120.0,4190.0,3675.0,0.998,140.25,,
@@ -55,7 +55,7 @@
 009680,모토닉,System1(단기),확정,True,True,False,False,10260.0,10225.0,9610.0,1.006,159.25,,10260.0
 010120,LS ELECTRIC,System1(단기),관심,False,False,False,True,169800.0,174900.0,105000.0,0.994,10665.0,,
 011070,LG이노텍,System1(단기),확정,False,False,False,True,335500.0,339500.0,249000.0,0.999,21200.0,,340500.0
-011200,HMM,System1(단기),관심,False,False,False,True,23150.0,23550.0,21150.0,0.996,831.75,,
+011200,HMM,System1(단기),확정,False,False,False,True,23150.0,23550.0,21150.0,0.996,831.75,,23550.0
 0120G0,삼양바이오팜,System1(단기),관심,False,False,False,True,49400.0,50800.0,35400.0,0.998,2860.0,,
 0120G0,삼양바이오팜,System2(중장기),관심,False,False,False,True,49400.0,51200.0,35400.0,0.99,2860.0,,
 012030,DB,System1(단기),탈락,True,True,False,False,2735.0,2730.0,2220.0,1.024,168.75,,
@@ -80,7 +80,7 @@
 047040,대우건설,System1(단기),관심,False,False,False,True,12190.0,12550.0,9340.0,0.998,801.5,,
 064350,현대로템,System1(단기),관심,False,False,False,True,72800.0,76500.0,56700.0,0.999,3915.0,,
 067830,세이브존I&C,System1(단기),관심,False,False,False,True,2280.0,2320.0,1950.0,0.991,98.5,,
-071050,한국금융지주,System1(단기),관심,False,False,False,True,161500.0,162900.0,116500.0,0.996,7335.0,,
+071050,한국금융지주,System1(단기),확정,False,False,False,True,161500.0,162900.0,116500.0,0.996,7335.0,,163400.0
 071055,한국금융지주우,System1(단기),관심,False,False,False,True,117800.0,119900.0,98700.0,0.992,5490.0,,
 071970,HD현대마린엔진,System1(단기),관심,False,False,False,True,39900.0,41300.0,29450.0,0.995,2342.5,,
 075580,세진중공업,System1(단기),관심,False,False,False,True,7060.0,7330.0,5570.0,0.996,377.5,,
