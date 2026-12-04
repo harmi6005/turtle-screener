@@ -80,7 +80,7 @@ FITB,FITB,System1(단기),청산,False,False,True,False,49.51,56.39,49.26,0.881,
 FITB,FITB,System2(중장기),청산,False,False,True,False,49.51,56.39,49.26,0.881,1.34,,
 FISV,FISV,System1(단기),청산,False,False,True,False,54.74,65.27,55.66,0.852,2.26,,
 FISV,FISV,System2(중장기),청산,False,False,True,False,54.74,65.27,55.66,0.852,2.26,,
-FTV,FTV,System1(단기),관심,False,False,False,True,68.03,68.87,63.82,0.992,1.51,,
+FTV,FTV,System1(단기),탈락,False,False,False,True,68.03,68.87,63.82,0.992,1.51,,
 FTV,FTV,System2(중장기),관심,False,False,False,True,68.03,68.87,63.82,0.992,1.51,,
 GNRC,GNRC,System1(단기),탈락,False,False,False,True,236.48,236.53,187.05,1.0,12.33,,
 GNRC,GNRC,System2(중장기),탈락,False,False,False,True,236.48,236.53,168.79,1.0,12.33,,
@@ -180,8 +180,8 @@ TGT,TGT,System1(단기),탈락,True,True,False,False,177.57,176.73,159.95,1.005,
 TGT,TGT,System2(중장기),탈락,True,True,False,False,177.57,176.73,153.71,1.005,5.76,,
 TSLA,TSLA,System1(단기),확정,False,False,False,True,425.27,427.86,344.33,0.997,19.96,,429.08
 TSLA,TSLA,System2(중장기),확정,False,False,False,True,425.27,427.86,338.15,0.997,19.96,,429.08
-TKO,TKO,System1(단기),관심,False,False,False,True,203.13,205.67,177.56,0.992,6.82,,
-TKO,TKO,System2(중장기),관심,False,False,False,True,203.13,205.67,177.56,0.992,6.82,,
+TKO,TKO,System1(단기),확정,False,False,False,True,203.13,205.67,177.56,0.992,6.82,,205.77
+TKO,TKO,System2(중장기),확정,False,False,False,True,203.13,205.67,177.56,0.992,6.82,,205.77
 TSCO,TSCO,System1(단기),청산,False,False,True,False,37.54,40.53,37.28,0.93,1.33,,
 UPS,UPS,System1(단기),탈락,False,False,False,True,117.66,118.33,105.67,0.999,2.61,,
 UPS,UPS,System2(중장기),탈락,False,False,False,True,117.66,118.33,105.67,0.999,2.61,,
