@@ -19,8 +19,8 @@ BAC,BAC,System1(단기),청산,False,False,True,False,46.61,53.03,46.88,0.892,1.
 BAC,BAC,System2(중장기),청산,False,False,True,False,46.61,58.5,46.88,0.809,1.07,,
 BDX,BDX,System1(단기),관심,False,False,False,True,217.76,222.78,211.32,0.99,4.55,,
 BDX,BDX,System2(중장기),관심,False,False,False,True,217.76,222.78,206.5,0.99,4.55,,
-BBY,BBY,System1(단기),관심,False,False,False,True,106.54,106.83,96.0,0.999,3.74,,
-BBY,BBY,System2(중장기),관심,False,False,False,True,106.54,106.83,96.0,0.999,3.74,,
+BBY,BBY,System1(단기),확정,False,False,False,True,106.54,106.83,96.0,0.999,3.74,,106.9
+BBY,BBY,System2(중장기),확정,False,False,False,True,106.54,106.83,96.0,0.999,3.74,,106.9
 BX,BX,System1(단기),관심,False,False,False,True,122.97,127.67,110.45,0.992,3.88,,
 BX,BX,System2(중장기),관심,False,False,False,True,122.97,127.67,110.45,0.992,3.88,,
 BMY,BMY,System1(단기),관심,False,False,False,True,64.43,65.54,57.88,0.99,1.67,,
