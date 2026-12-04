@@ -124,8 +124,8 @@ LVS,LVS,System1(단기),청산,False,False,True,False,35.3,41.73,36.32,0.862,1.2
 LVS,LVS,System2(중장기),청산,False,False,True,False,35.3,41.73,36.32,0.862,1.21,,
 LEN,LEN,System1(단기),청산,False,False,True,False,78.54,95.22,79.01,0.836,3.19,,
 LEN,LEN,System2(중장기),청산,False,False,True,False,78.54,95.22,79.01,0.836,3.19,,
-LIN,LIN,System1(단기),관심,False,False,False,True,529.13,533.94,500.26,0.991,9.81,,
-LIN,LIN,System2(중장기),관심,False,False,False,True,529.13,533.94,500.26,0.991,9.81,,
+LIN,LIN,System1(단기),탈락,False,False,False,True,529.13,533.94,500.26,0.991,9.81,,
+LIN,LIN,System2(중장기),탈락,False,False,False,True,529.13,533.94,500.26,0.991,9.81,,
 LMT,LMT,System1(단기),탈락,False,False,False,True,611.93,616.69,559.89,0.996,15.73,,
 L,L,System1(단기),청산,False,False,True,False,107.63,114.45,108.68,0.949,1.81,,
 LOW,LOW,System1(단기),확정,False,False,False,True,238.5,239.45,211.0,0.999,6.31,,239.71
