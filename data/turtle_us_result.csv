@@ -81,7 +81,7 @@ FITB,FITB,System2(중장기),청산,False,False,True,False,49.51,56.39,49.26,0.8
 FISV,FISV,System1(단기),청산,False,False,True,False,54.74,65.27,55.66,0.852,2.26,,
 FISV,FISV,System2(중장기),청산,False,False,True,False,54.74,65.27,55.66,0.852,2.26,,
 FTV,FTV,System1(단기),탈락,False,False,False,True,68.03,68.87,63.82,0.992,1.51,,
-FTV,FTV,System2(중장기),관심,False,False,False,True,68.03,68.87,63.82,0.992,1.51,,
+FTV,FTV,System2(중장기),확정,False,False,False,True,68.03,68.87,63.82,0.992,1.51,,68.88
 GNRC,GNRC,System1(단기),탈락,False,False,False,True,236.48,236.53,187.05,1.0,12.33,,
 GNRC,GNRC,System2(중장기),탈락,False,False,False,True,236.48,236.53,168.79,1.0,12.33,,
 GD,GD,System1(단기),확정,False,False,False,True,373.47,374.39,340.69,0.999,7.64,,374.66
@@ -106,8 +106,8 @@ HBAN,HBAN,System2(중장기),청산,False,False,True,False,14.34,16.57,14.23,0.8
 HII,HII,System1(단기),탈락,False,False,False,True,312.07,315.33,278.48,0.992,10.03,,
 IEX,IEX,System1(단기),탈락,False,False,False,True,239.47,242.05,218.43,0.992,6.41,,
 IEX,IEX,System2(중장기),탈락,False,False,False,True,239.47,242.05,218.43,0.992,6.41,,
-IR,IR,System1(단기),관심,False,False,False,True,88.93,89.36,78.0,0.999,2.94,,
-IR,IR,System2(중장기),관심,False,False,False,True,88.93,89.36,78.0,0.999,2.94,,
+IR,IR,System1(단기),탈락,False,False,False,True,88.93,89.36,78.0,0.999,2.94,,
+IR,IR,System2(중장기),탈락,False,False,False,True,88.93,89.36,78.0,0.999,2.94,,
 PODD,PODD,System1(단기),청산,False,False,True,False,129.41,168.47,130.77,0.783,6.89,,
 PODD,PODD,System2(중장기),청산,False,False,True,False,129.41,168.47,130.77,0.783,6.89,,
 INTU,INTU,System1(단기),청산,False,False,True,False,264.7,366.47,263.7,0.742,13.4,,
