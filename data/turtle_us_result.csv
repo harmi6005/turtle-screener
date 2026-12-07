@@ -64,7 +64,7 @@ FE,FE,System2(중장기),관심,False,False,False,True,47.33,48.01,45.82,0.99,0.
 FTV,FTV,System1(단기),관심,False,False,False,True,68.24,68.88,63.82,0.993,1.36,,
 FTV,FTV,System2(중장기),관심,False,False,False,True,68.24,68.88,63.82,0.993,1.36,,
 FOXA,FOXA,System1(단기),탈락,False,False,False,True,69.96,70.07,62.33,0.999,2.18,,
-FOXA,FOXA,System2(중장기),관심,False,False,False,True,69.96,70.47,62.33,0.993,2.18,,
+FOXA,FOXA,System2(중장기),탈락,False,False,False,True,69.96,70.47,62.33,0.993,2.18,,
 FOX,FOX,System1(단기),확정,True,True,False,False,62.51,62.47,55.67,1.001,1.91,,62.69
 FOX,FOX,System2(중장기),확정,True,True,False,False,62.51,62.47,55.67,1.001,1.91,,62.69
 GEHC,GEHC,System1(단기),관심,False,False,False,True,84.43,85.32,80.29,0.999,1.89,,
