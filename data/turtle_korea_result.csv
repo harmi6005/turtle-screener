@@ -1,12 +1,12 @@
 ﻿code,name,system,signal,entry_signal,fresh_entry_signal,exit_signal,watch_signal,close,n_high,n_low,n_high_ratio,atr,high,entry_price
 000070,삼양홀딩스,System1(단기),탈락,False,False,False,True,53800.0,55100.0,47550.0,0.998,1362.5,,
-000040,다이나맥,System1(단기),관심,False,False,False,True,1194.0,1200.0,982.0,0.998,70.25,,
+000040,다이나맥,System1(단기),탈락,False,False,False,True,1194.0,1200.0,982.0,0.998,70.25,,
 000050,경방,System1(단기),탈락,False,False,False,True,7650.0,7850.0,7060.0,0.991,260.0,,
-000080,하이트진로,System1(단기),관심,False,False,False,True,16520.0,16660.0,15700.0,0.996,439.5,,
+000080,하이트진로,System1(단기),탈락,False,False,False,True,16520.0,16660.0,15700.0,0.996,439.5,,
 000080,하이트진로,System2(중장기),탈락,False,False,False,True,16520.0,16750.0,15480.0,0.991,439.5,,
 000490,대동,System1(단기),청산,False,False,True,False,4410.0,6880.0,4550.0,0.693,396.75,,
 000490,대동,System2(중장기),청산,False,False,True,False,4410.0,8090.0,4550.0,0.59,396.75,,
-000430,대원강업,System1(단기),진입,True,True,False,False,4195.0,4190.0,3675.0,1.002,144.5,,
+000430,대원강업,System1(단기),확정,True,True,False,False,4195.0,4190.0,3675.0,1.002,144.5,,4200.0
 000725,현대건설우,System1(단기),탈락,False,False,False,True,42950.0,44850.0,37400.0,0.991,2207.5,,
 000815,삼성화재우,System1(단기),탈락,False,False,False,True,372500.0,381000.0,339500.0,0.996,10400.0,,
 000970,한국주철관,System1(단기),탈락,False,False,False,True,6400.0,6720.0,6000.0,0.994,223.5,,
@@ -314,7 +314,7 @@
 200780,비씨월드제약,System1(단기),탈락,False,False,False,True,2875.0,2960.0,2695.0,0.998,133.75,,
 206560,덱스터,System1(단기),청산,False,False,True,False,801.0,950.0,0.0,0.0,578.55,,
 206560,덱스터,System2(중장기),청산,False,False,True,False,801.0,1215.0,0.0,0.0,578.55,,
-210120,빅텐츠,System2(중장기),확정,True,True,True,False,2345.0,2345.0,0.0,0.0,2345.0,,2345.0
+210120,빅텐츠,System2(중장기),확정이탈,True,True,True,False,2345.0,2345.0,0.0,0.0,2345.0,,2345.0
 211050,인카금융서비스,System1(단기),청산,False,False,True,False,10160.0,10990.0,10220.0,0.957,449.5,,
 214450,파마리서치,System1(단기),청산,False,False,True,False,255000.0,287500.0,254000.0,0.951,17125.0,,
 217820,원익피앤이,System1(단기),탈락,False,False,False,True,1802.0,2020.0,1541.0,0.995,137.6,,
@@ -328,7 +328,7 @@
 219750,한국비티비,System1(단기),청산,False,False,True,False,2360.0,3065.0,2505.0,0.852,275.25,,
 219750,한국비티비,System2(중장기),청산,False,False,True,False,2360.0,3405.0,2450.0,0.767,275.25,,
 222420,쎄노텍,System1(단기),탈락,False,False,False,True,990.0,1022.0,778.0,0.998,83.25,,
-222980,한국맥널티,System1(단기),관심,False,False,False,True,2280.0,2295.0,2000.0,0.993,128.55,,
+222980,한국맥널티,System1(단기),탈락,False,False,False,True,2280.0,2295.0,2000.0,0.993,128.55,,
 225430,케이엠제약,System2(중장기),청산,False,False,True,False,698.0,820.0,0.0,0.0,698.0,,
 226950,올릭스,System1(단기),탈락,False,False,False,True,110000.0,120500.0,70500.0,0.994,8720.0,,
 228670,레이,System1(단기),탈락,False,False,False,True,4345.0,4590.0,3460.0,0.991,265.75,,
