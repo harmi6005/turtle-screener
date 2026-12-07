@@ -96,7 +96,7 @@ MRSH,MRSH,System2(중장기),관심,False,False,False,True,218.69,219.9,202.14,0
 MAS,MAS,System1(단기),탈락,True,True,False,False,88.54,88.51,82.24,1.001,2.12,,
 MAS,MAS,System2(중장기),탈락,True,True,False,False,88.54,88.51,81.41,1.001,2.12,,
 MA,MA,System1(단기),확정,True,True,False,False,677.03,676.54,624.11,1.002,13.18,,678.35
-MA,MA,System2(중장기),관심,False,False,False,True,677.03,681.99,624.11,0.994,13.18,,
+MA,MA,System2(중장기),탈락,False,False,False,True,677.03,681.99,624.11,0.994,13.18,,
 MKC,MKC,System1(단기),관심,False,False,False,True,50.08,50.61,46.15,0.992,1.64,,
 MCD,MCD,System1(단기),확정,True,True,False,False,287.05,286.42,269.12,1.006,5.78,,287.58
 MCD,MCD,System2(중장기),확정,True,True,False,False,287.05,286.42,265.62,1.006,5.78,,287.58
