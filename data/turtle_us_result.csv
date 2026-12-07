@@ -22,7 +22,7 @@ CDW,CDW,System1(단기),관심,False,False,False,True,187.71,188.86,158.28,0.994
 CDW,CDW,System2(중장기),관심,False,False,False,True,187.71,188.86,150.41,0.994,7.92,,
 COR,COR,System1(단기),관심,False,False,False,True,360.74,363.5,335.9,0.992,8.15,,
 COR,COR,System2(중장기),관심,False,False,False,True,360.74,363.5,332.04,0.992,8.15,,
-CNP,CNP,System1(단기),관심,False,False,False,True,42.01,42.25,38.98,0.997,0.64,,
+CNP,CNP,System1(단기),탈락,False,False,False,True,42.01,42.25,38.98,0.997,0.64,,
 CNP,CNP,System2(중장기),관심,False,False,False,True,42.01,42.5,38.79,0.991,0.64,,
 CB,CB,System1(단기),관심,False,False,False,True,381.61,383.61,367.52,0.998,6.11,,
 CB,CB,System2(중장기),관심,False,False,False,True,381.61,384.26,360.48,0.996,6.11,,
@@ -39,7 +39,7 @@ COIN,COIN,System1(단기),청산,False,False,True,False,92.11,139.75,90.67,0.66,
 COIN,COIN,System2(중장기),청산,False,False,True,False,92.11,208.33,90.67,0.443,7.33,,
 STZ,STZ,System1(단기),확정,True,True,False,False,149.18,148.59,136.2,1.005,3.49,,148.84
 STZ,STZ,System2(중장기),탈락,False,False,False,True,149.18,149.43,136.2,1.0,3.49,,
-CPAY,CPAY,System1(단기),관심,False,False,False,True,469.01,471.29,428.8,0.999,11.59,,
+CPAY,CPAY,System1(단기),확정,False,False,False,True,469.01,471.29,428.8,0.999,11.59,,473.0
 COST,COST,System1(단기),관심,False,False,False,True,1112.25,1118.45,1055.39,0.999,17.47,,
 COST,COST,System2(중장기),관심,False,False,False,True,1112.25,1118.45,1014.5,0.999,17.47,,
 DRI,DRI,System1(단기),관심,False,False,False,True,243.89,246.83,225.01,0.996,5.79,,
@@ -101,8 +101,8 @@ MKC,MKC,System1(단기),관심,False,False,False,True,50.08,50.61,46.15,0.992,1.
 MCD,MCD,System1(단기),확정,True,True,False,False,287.05,286.42,269.12,1.006,5.78,,287.58
 MCD,MCD,System2(중장기),확정,True,True,False,False,287.05,286.42,265.62,1.006,5.78,,287.58
 MSCI,MSCI,System1(단기),확정,True,True,False,False,670.88,669.98,607.2,1.001,15.33,,670.74
-NDAQ,NDAQ,System1(단기),관심,False,False,False,True,112.68,113.56,102.32,0.994,2.35,,
-NDAQ,NDAQ,System2(중장기),관심,False,False,False,True,112.68,113.56,102.32,0.994,2.35,,
+NDAQ,NDAQ,System1(단기),확정,False,False,False,True,112.68,113.56,102.32,0.994,2.35,,113.66
+NDAQ,NDAQ,System2(중장기),확정,False,False,False,True,112.68,113.56,102.32,0.994,2.35,,113.66
 NUE,NUE,System1(단기),관심,False,False,False,True,272.66,274.3,236.76,1.0,8.65,,
 OMC,OMC,System1(단기),탈락,False,False,False,True,94.98,95.15,84.47,0.999,2.31,,
 OMC,OMC,System2(중장기),탈락,False,False,False,True,94.98,95.15,84.27,0.999,2.31,,
