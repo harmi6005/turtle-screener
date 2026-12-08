@@ -56,7 +56,7 @@ LULU,LULU,System1(단기),청산,False,False,True,False,96.29,114.69,96.45,0.844
 LULU,LULU,System2(중장기),청산,False,False,True,False,96.29,114.73,96.45,0.844,4.36,,
 MTB,MTB,System1(단기),청산,False,False,True,False,203.02,223.25,203.97,0.916,4.3,,
 MTB,MTB,System2(중장기),청산,False,False,True,False,203.02,228.04,203.97,0.897,4.3,,
-MAR,MAR,System1(단기),관심,False,False,False,True,427.91,431.19,408.02,0.993,7.81,,
+MAR,MAR,System1(단기),확정,False,False,False,True,427.91,431.19,408.02,0.993,7.81,,431.32
 MA,MA,System1(단기),관심,False,False,False,True,675.46,682.16,629.0,0.992,13.01,,
 MA,MA,System2(중장기),관심,False,False,False,True,675.46,682.16,624.11,0.992,13.01,,
 META,META,System1(단기),확정,True,True,False,False,660.24,659.18,567.75,1.015,23.53,,660.84
