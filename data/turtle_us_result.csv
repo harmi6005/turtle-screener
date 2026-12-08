@@ -64,7 +64,7 @@ MSCI,MSCI,System1(단기),관심,False,False,False,True,665.18,671.46,617.1,0.99
 NDAQ,NDAQ,System1(단기),확정,False,False,False,True,113.55,113.67,104.21,0.999,2.35,,113.98
 NDAQ,NDAQ,System2(중장기),확정,False,False,False,True,113.55,113.67,102.32,0.999,2.35,,113.98
 NWSA,NWSA,System1(단기),관심,False,False,False,True,26.82,27.19,25.26,0.991,0.63,,
-NWS,NWS,System1(단기),관심,False,False,False,True,30.19,30.32,28.12,0.999,0.73,,
+NWS,NWS,System1(단기),탈락,False,False,False,True,30.19,30.32,28.12,0.999,0.73,,
 PEP,PEP,System1(단기),청산,False,False,True,False,137.05,146.68,136.68,0.935,2.9,,
 PNC,PNC,System1(단기),청산,False,False,True,False,209.73,234.95,210.52,0.903,5.21,,
 PNC,PNC,System2(중장기),청산,False,False,True,False,209.73,239.59,210.52,0.885,5.21,,
