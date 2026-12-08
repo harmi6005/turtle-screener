@@ -42,8 +42,8 @@ HST,HST,System1(단기),관심,False,False,False,True,26.0,26.19,24.33,0.993,0.5
 HST,HST,System2(중장기),관심,False,False,False,True,26.0,26.19,24.04,0.993,0.54,,
 HBAN,HBAN,System1(단기),청산,False,False,True,False,13.99,16.1,13.99,0.878,0.36,,
 HBAN,HBAN,System2(중장기),청산,False,False,True,False,13.99,16.48,13.99,0.858,0.36,,
-IBM,IBM,System1(단기),관심,False,False,False,True,276.12,281.0,228.6,0.994,8.46,,
-IBM,IBM,System2(중장기),관심,False,False,False,True,276.12,281.0,222.74,0.994,8.46,,
+IBM,IBM,System1(단기),확정,False,False,False,True,276.12,281.0,228.6,0.994,8.46,,281.7
+IBM,IBM,System2(중장기),확정,False,False,False,True,276.12,281.0,222.74,0.994,8.46,,281.7
 ICE,ICE,System1(단기),관심,False,False,False,True,180.35,181.57,170.45,0.994,3.44,,
 ICE,ICE,System2(중장기),관심,False,False,False,True,180.35,181.57,169.2,0.994,3.44,,
 JKHY,JKHY,System1(단기),청산,False,False,True,False,167.16,183.64,168.52,0.94,5.13,,
