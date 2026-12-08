@@ -35,7 +35,7 @@ DUK,DUK,System2(중장기),관심,False,False,False,True,130.79,133.12,126.07,0.
 EXPD,EXPD,System1(단기),관심,False,False,False,True,207.27,209.38,191.09,0.996,4.8,,
 EXPD,EXPD,System2(중장기),관심,False,False,False,True,207.27,209.38,183.47,0.996,4.8,,
 FFIV,FFIV,System1(단기),관심,False,False,False,True,411.63,429.16,304.43,0.99,17.71,,
-FTNT,FTNT,System1(단기),관심,False,False,False,True,178.76,182.0,127.58,0.997,8.48,,
+FTNT,FTNT,System1(단기),탈락,False,False,False,True,178.76,182.0,127.58,0.997,8.48,,
 GEHC,GEHC,System1(단기),관심,False,False,False,True,84.11,85.32,80.56,0.991,1.83,,
 GPC,GPC,System1(단기),관심,False,False,False,True,126.4,127.51,115.4,0.995,3.5,,
 HST,HST,System1(단기),관심,False,False,False,True,26.0,26.19,24.33,0.993,0.54,,
@@ -71,8 +71,8 @@ PNC,PNC,System2(중장기),청산,False,False,True,False,209.73,239.59,210.52,0.
 PG,PG,System1(단기),관심,False,False,False,True,177.1,178.24,167.49,0.994,2.65,,
 PG,PG,System2(중장기),관심,False,False,False,True,177.1,178.24,165.23,0.994,2.65,,
 PRU,PRU,System1(단기),청산,False,False,True,False,117.85,122.89,117.16,0.963,2.46,,
-PTC,PTC,System1(단기),관심,False,False,False,True,196.72,197.08,195.16,0.999,0.87,,
-PTC,PTC,System2(중장기),관심,False,False,False,True,196.72,197.08,194.76,0.999,0.87,,
+PTC,PTC,System1(단기),확정,False,False,False,True,196.72,197.08,195.16,0.999,0.87,,197.09
+PTC,PTC,System2(중장기),확정,False,False,False,True,196.72,197.08,194.76,0.999,0.87,,197.09
 REGN,REGN,System1(단기),확정,True,True,False,False,1040.6,1037.96,916.33,1.004,27.28,,1039.68
 REGN,REGN,System2(중장기),확정,True,True,False,False,1040.6,1037.96,897.38,1.004,27.28,,1039.68
 RF,RF,System1(단기),청산,False,False,True,False,26.05,28.93,26.12,0.91,0.6,,
