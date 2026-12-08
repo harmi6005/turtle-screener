@@ -2,8 +2,8 @@ code,name,system,signal,entry_signal,fresh_entry_signal,exit_signal,watch_signal
 AKAM,AKAM,System1(단기),확정,True,True,False,False,110.17,110.14,85.32,1.022,5.13,,110.42
 AEE,AEE,System1(단기),청산,False,False,True,False,111.91,115.93,111.81,0.967,1.73,,
 AIG,AIG,System1(단기),청산,False,False,True,False,79.19,83.91,78.92,0.944,1.53,,
-AWK,AWK,System1(단기),관심,False,False,False,True,158.23,159.14,145.63,0.995,3.07,,
-AWK,AWK,System2(중장기),관심,False,False,False,True,158.23,159.14,145.63,0.995,3.07,,
+AWK,AWK,System1(단기),탈락,False,False,False,True,158.23,159.14,145.63,0.995,3.07,,
+AWK,AWK,System2(중장기),탈락,False,False,False,True,158.23,159.14,145.63,0.995,3.07,,
 APTV,APTV,System1(단기),청산,False,False,True,False,36.29,40.61,36.35,0.909,1.36,,
 ADM,ADM,System1(단기),청산,False,False,True,False,64.16,72.86,64.21,0.895,1.79,,
 ADM,ADM,System2(중장기),청산,False,False,True,False,64.16,85.75,64.21,0.76,1.79,,
