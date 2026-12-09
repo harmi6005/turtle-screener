@@ -199,7 +199,7 @@ NXPI,NXPI,System2(중장기),확정,True,True,False,False,275.11,274.21,227.09,1
 PWR,PWR,System1(단기),확정,True,True,False,False,690.65,689.95,539.65,1.005,36.89,,690.23
 TSLA,TSLA,System2(중장기),확정,False,False,False,True,425.27,427.86,338.15,0.997,19.96,,429.08
 VST,VST,System1(단기),확정,False,False,False,True,135.44,136.73,114.85,0.997,6.44,,136.87
-ESS,ESS,System1(단기),확정,False,False,False,True,279.69,281.31,267.93,1.0,5.49,,281.32
+ESS,ESS,System1(단기),확정이탈,False,False,False,True,279.69,281.31,267.93,1.0,5.49,,281.32
 PNR,PNR,System1(단기),확정,True,True,False,False,73.6,73.26,65.8,1.008,2.16,,73.6
 PNR,PNR,System2(중장기),확정,True,True,False,False,73.6,73.26,64.64,1.008,2.16,,73.6
 MGM,MGM,System1(단기),확정,True,True,False,False,34.64,34.57,32.26,1.013,1.17,,34.65
