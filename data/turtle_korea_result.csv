@@ -186,7 +186,7 @@
 011080,형지I&C,System1(단기),청산,False,False,True,False,523.0,850.0,0.0,0.0,385.55,,
 011080,형지I&C,System2(중장기),청산,False,False,True,False,523.0,1482.0,0.0,0.0,385.55,,
 012340,뉴인텍,System2(중장기),청산,False,False,True,False,544.0,1099.0,0.0,0.0,544.0,,
-014100,메디앙스,System1(단기),관심,False,False,False,True,1691.0,1699.0,1497.0,0.999,123.4,,
+014100,메디앙스,System1(단기),탈락,False,False,False,True,1691.0,1699.0,1497.0,0.999,123.4,,
 017480,삼현철강,System1(단기),관심,False,False,False,True,4675.0,4700.0,4310.0,0.997,88.75,,
 019570,GMI벤처,System1(단기),청산,False,False,True,False,1838.0,2930.0,1907.0,0.682,206.0,,
 019570,GMI벤처,System2(중장기),청산,False,False,True,False,1838.0,3705.0,1907.0,0.539,206.0,,
