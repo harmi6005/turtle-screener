@@ -1,5 +1,5 @@
 ﻿code,name,system,signal,entry_signal,fresh_entry_signal,exit_signal,watch_signal,close,n_high,n_low,n_high_ratio,atr,high,entry_price
-000050,경방,System2(중장기),관심,False,False,False,True,8180.0,8260.0,7060.0,0.996,271.0,,
+000050,경방,System2(중장기),탈락,False,False,False,True,8180.0,8260.0,7060.0,0.996,271.0,,
 000070,삼양홀딩스,System2(중장기),탈락,False,False,False,True,60100.0,60800.0,47550.0,0.992,1597.5,,
 000140,하이트진로홀딩스,System1(단기),확정,True,True,False,False,7860.0,7840.0,7230.0,1.005,227.0,,7900.0
 000325,노루홀딩스우,System1(단기),탈락,True,True,False,False,28450.0,28450.0,26950.0,1.002,480.0,,
@@ -36,8 +36,8 @@
 003610,방림,System1(단기),탈락,False,False,False,True,5800.0,5830.0,5440.0,0.998,135.5,,
 003580,HLB글로벌,System1(단기),청산,False,False,True,False,1228.0,1547.0,1180.0,0.866,81.8,,
 003580,HLB글로벌,System2(중장기),청산,False,False,True,False,1228.0,2760.0,1173.0,0.485,81.8,,
-003850,보령,System1(단기),관심,False,False,False,True,9220.0,9250.0,8210.0,0.998,226.5,,
-003850,보령,System2(중장기),관심,False,False,False,True,9220.0,9250.0,8210.0,0.998,226.5,,
+003850,보령,System1(단기),확정,False,False,False,True,9220.0,9250.0,8210.0,0.998,226.5,,9250.0
+003850,보령,System2(중장기),확정,False,False,False,True,9220.0,9250.0,8210.0,0.998,226.5,,9250.0
 004150,한솔홀딩스,System2(중장기),탈락,False,False,False,True,3450.0,3810.0,2810.0,0.991,133.25,,
 004360,세방,System1(단기),확정,True,True,False,False,12300.0,12270.0,10650.0,1.012,384.0,,12470.0
 004545,깨끗한나라우,System1(단기),청산,False,False,True,False,3775.0,11460.0,4025.0,0.348,1300.5,,
@@ -324,7 +324,7 @@
 178320,서진시스템,System1(단기),청산,False,False,True,False,30550.0,39200.0,27700.0,0.782,3232.5,,
 179900,유티아이,System1(단기),청산,False,False,True,False,2025.0,2775.0,1909.0,0.739,206.65,,
 182360,큐브엔터,System1(단기),청산,False,False,True,False,7030.0,8450.0,6900.0,0.847,534.0,,
-194700,노바렉스,System1(단기),관심,False,False,False,True,9020.0,9080.0,8010.0,0.994,342.5,,
+194700,노바렉스,System1(단기),확정,False,False,False,True,9020.0,9080.0,8010.0,0.994,342.5,,9100.0
 196450,코아시아씨엠,System1(단기),청산,False,False,True,False,3165.0,3730.0,2970.0,0.854,317.5,,
 196450,코아시아씨엠,System2(중장기),청산,False,False,True,False,3165.0,4500.0,2970.0,0.708,317.5,,
 199550,레이저옵텍,System1(단기),탈락,False,False,False,True,3360.0,3500.0,2750.0,0.996,238.5,,
