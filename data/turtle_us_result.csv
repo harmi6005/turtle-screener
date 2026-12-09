@@ -105,7 +105,7 @@ RF,RF,System1(단기),청산,False,False,True,False,26.07,28.93,26.12,0.91,0.61,
 RF,RF,System2(중장기),청산,False,False,True,False,26.07,29.44,26.12,0.894,0.61,,
 ROST,ROST,System1(단기),청산,False,False,True,False,194.67,243.22,195.53,0.811,7.5,,
 ROST,ROST,System2(중장기),청산,False,False,True,False,194.67,248.74,195.53,0.793,7.5,,
-SPGI,SPGI,System1(단기),관심,False,False,False,True,478.61,480.62,444.69,0.997,10.12,,
+SPGI,SPGI,System1(단기),확정,False,False,False,True,478.61,480.62,444.69,0.997,10.12,,481.15
 LUV,LUV,System1(단기),청산,False,False,True,False,44.11,47.7,44.1,0.963,1.51,,
 LUV,LUV,System2(중장기),청산,False,False,True,False,44.11,47.7,43.8,0.963,1.51,,
 SYK,SYK,System1(단기),청산,False,False,True,False,305.72,334.89,305.08,0.936,9.68,,
@@ -139,8 +139,8 @@ WSM,WSM,System1(단기),청산,False,False,True,False,187.8,264.85,187.15,0.721,
 WSM,WSM,System2(중장기),청산,False,False,True,False,187.8,274.45,187.15,0.696,9.75,,
 WTW,WTW,System1(단기),관심,False,False,False,True,360.07,361.84,327.09,0.997,8.6,,
 WTW,WTW,System2(중장기),관심,False,False,False,True,360.07,361.84,325.16,0.997,8.6,,
-YUM,YUM,System1(단기),관심,False,False,False,True,168.54,170.24,159.55,0.993,3.28,,
-YUM,YUM,System2(중장기),관심,False,False,False,True,168.54,170.24,156.01,0.993,3.28,,
+YUM,YUM,System1(단기),확정,False,False,False,True,168.54,170.24,159.55,0.993,3.28,,170.31
+YUM,YUM,System2(중장기),확정,False,False,False,True,168.54,170.24,156.01,0.993,3.28,,170.31
 AKAM,AKAM,System1(단기),확정,True,True,False,False,110.17,110.14,85.32,1.022,5.13,,110.42
 IBM,IBM,System1(단기),확정,False,False,False,True,276.12,281.0,228.6,0.994,8.46,,281.7
 IBM,IBM,System2(중장기),확정,False,False,False,True,276.12,281.0,222.74,0.994,8.46,,281.7
