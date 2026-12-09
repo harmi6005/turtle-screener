@@ -131,7 +131,7 @@ URI,URI,System1(단기),탈락,False,False,False,True,1127.06,1171.57,966.1,0.99
 VRSK,VRSK,System1(단기),관심,False,False,False,True,210.9,213.75,193.67,0.991,6.61,,
 VZ,VZ,System1(단기),탈락,False,False,False,True,49.03,49.56,45.66,0.993,1.01,,
 VZ,VZ,System2(중장기),탈락,False,False,False,True,49.03,49.56,45.08,0.993,1.01,,
-V,V,System1(단기),관심,False,False,False,True,437.47,438.12,404.01,0.999,8.28,,
+V,V,System1(단기),확정,False,False,False,True,437.47,438.12,404.01,0.999,8.28,,438.17
 V,V,System2(중장기),탈락,False,False,False,True,437.47,441.41,400.74,0.991,8.28,,
 WMT,WMT,System1(단기),청산,False,False,True,False,126.31,133.19,125.05,0.952,2.64,,
 WFC,WFC,System1(단기),청산,False,False,True,False,79.4,86.86,79.14,0.922,1.92,,
