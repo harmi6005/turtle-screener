@@ -208,7 +208,7 @@ NI,NI,System2(중장기),확정이탈,False,False,False,True,46.01,46.15,41.39,0
 STE,STE,System2(중장기),확정이탈,False,False,False,True,253.62,259.25,219.0,0.995,6.69,,259.6
 FERG,FERG,System1(단기),확정,False,False,False,True,261.28,265.29,227.21,0.994,7.98,,265.66
 FERG,FERG,System2(중장기),확정,False,False,False,True,261.28,265.29,217.87,0.994,7.98,,265.66
-VTRS,VTRS,System1(단기),확정,False,False,False,True,19.7,19.96,17.86,0.992,0.54,,19.96
+VTRS,VTRS,System1(단기),확정이탈,False,False,False,True,19.7,19.96,17.86,0.992,0.54,,19.96
 VTRS,VTRS,System2(중장기),확정,False,False,False,True,19.7,19.96,17.19,0.992,0.54,,19.96
 ALL,ALL,System2(중장기),확정,True,True,False,False,271.56,270.69,224.75,1.038,6.19,,271.89
 TYL,TYL,System2(중장기),확정,True,True,False,False,426.44,425.75,324.7,1.027,15.16,,426.0
