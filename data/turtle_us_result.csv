@@ -174,7 +174,7 @@ MO,MO,System2(중장기),확정,False,False,False,True,78.5,79.97,73.12,0.992,1.
 BMY,BMY,System1(단기),확정,False,False,False,True,64.43,65.54,57.88,0.99,1.67,,65.16
 MSI,MSI,System1(단기),확정,True,True,False,False,568.78,566.62,517.29,1.014,11.43,,568.85
 MSI,MSI,System2(중장기),확정,True,True,False,False,568.78,566.62,495.0,1.014,11.43,,568.85
-PCG,PCG,System1(단기),확정,True,True,False,False,14.76,14.74,13.62,1.012,0.33,,14.77
+PCG,PCG,System1(단기),확정이탈,True,True,False,False,14.76,14.74,13.62,1.012,0.33,,14.77
 PCG,PCG,System2(중장기),확정,True,True,False,False,14.76,14.74,12.85,1.012,0.33,,14.77
 RTX,RTX,System1(단기),확정,True,True,False,False,206.46,206.15,189.58,1.018,4.56,,206.56
 RTX,RTX,System2(중장기),확정,True,True,False,False,206.46,206.15,187.0,1.018,4.56,,206.56
