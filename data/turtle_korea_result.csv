@@ -91,7 +91,7 @@
 014790,HL D&I,System1(단기),관심,False,False,False,True,2525.0,2605.0,2280.0,0.992,102.5,,
 015260,에이엔피,System2(중장기),청산,False,False,True,False,171.0,523.0,0.0,0.0,171.0,,
 015360,INVENI,System1(단기),관심,False,False,False,True,13410.0,13600.0,12570.0,0.993,360.5,,
-016610,DB증권,System1(단기),관심,False,False,False,True,9180.0,9220.0,7860.0,0.999,348.0,,
+016610,DB증권,System1(단기),확정,False,False,False,True,9180.0,9220.0,7860.0,0.999,348.0,,9220.0
 016710,대성홀딩스,System1(단기),관심,False,False,False,True,7250.0,7390.0,6250.0,0.993,258.5,,
 016710,대성홀딩스,System2(중장기),관심,False,False,False,True,7250.0,7390.0,6250.0,0.993,258.5,,
 018470,조일알미늄,System1(단기),관심,False,False,False,True,4925.0,5010.0,4450.0,0.99,230.5,,
