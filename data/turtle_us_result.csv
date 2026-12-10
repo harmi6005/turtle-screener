@@ -213,7 +213,7 @@ VTRS,VTRS,System2(중장기),확정,False,False,False,True,19.7,19.96,17.19,0.99
 ALL,ALL,System2(중장기),확정,True,True,False,False,271.56,270.69,224.75,1.038,6.19,,271.89
 TYL,TYL,System2(중장기),확정,True,True,False,False,426.44,425.75,324.7,1.027,15.16,,426.0
 VRSK,VRSK,System2(중장기),확정,True,True,False,False,205.18,204.19,169.39,1.06,7.51,,204.96
-ERIE,ERIE,System2(중장기),확정,True,True,False,False,277.83,277.54,217.67,1.002,8.5,,277.83
+ERIE,ERIE,System2(중장기),확정이탈,True,True,False,False,277.83,277.54,217.67,1.002,8.5,,277.83
 FDS,FDS,System2(중장기),확정,False,False,False,True,344.03,345.66,271.38,0.999,12.25,,346.2
 MRNA,MRNA,System2(중장기),확정,False,False,False,True,247.9,254.48,179.53,0.997,21.48,,254.79
 AVY,AVY,System2(중장기),확정,False,False,False,True,185.48,187.43,164.1,0.996,3.84,,187.48
