@@ -159,11 +159,11 @@ CPAY,CPAY,System1(단기),확정,False,False,False,True,469.01,471.29,428.8,0.99
 FDS,FDS,System1(단기),확정,True,True,False,False,338.82,338.07,309.14,1.003,9.36,,338.86
 FOX,FOX,System1(단기),확정,True,True,False,False,62.51,62.47,55.67,1.001,1.91,,62.69
 FOX,FOX,System2(중장기),확정,True,True,False,False,62.51,62.47,55.67,1.001,1.91,,62.69
-KHC,KHC,System1(단기),확정,False,False,False,True,26.19,26.27,24.24,1.0,0.74,,26.3
+KHC,KHC,System1(단기),확정이탈,False,False,False,True,26.19,26.27,24.24,1.0,0.74,,26.3
 KHC,KHC,System2(중장기),확정,False,False,False,True,26.19,26.27,23.4,1.0,0.74,,26.3
 MCD,MCD,System1(단기),확정,True,True,False,False,287.05,286.42,269.12,1.006,5.78,,287.58
 MCD,MCD,System2(중장기),확정,True,True,False,False,287.05,286.42,265.62,1.006,5.78,,287.58
-O,O,System1(단기),확정,True,True,False,False,60.68,60.52,57.55,1.005,0.87,,60.66
+O,O,System1(단기),확정이탈,True,True,False,False,60.68,60.52,57.55,1.005,0.87,,60.66
 O,O,System2(중장기),확정,True,True,False,False,60.68,60.52,56.97,1.005,0.87,,60.66
 SYY,SYY,System1(단기),확정이탈,True,True,False,False,84.48,84.06,78.04,1.007,1.63,,84.43
 SYY,SYY,System2(중장기),확정,True,True,False,False,84.48,84.06,74.74,1.007,1.63,,84.43
@@ -180,7 +180,7 @@ RTX,RTX,System1(단기),확정,True,True,False,False,206.46,206.15,189.58,1.018,
 RTX,RTX,System2(중장기),확정,True,True,False,False,206.46,206.15,187.0,1.018,4.56,,206.56
 ULTA,ULTA,System1(단기),확정,True,True,False,False,675.46,674.04,613.3,1.014,19.24,,674.25
 ULTA,ULTA,System2(중장기),확정,True,True,False,False,675.46,674.04,613.3,1.014,19.24,,674.25
-UPS,UPS,System1(단기),확정,True,True,False,False,119.61,119.33,105.67,1.016,2.56,,119.58
+UPS,UPS,System1(단기),확정이탈,True,True,False,False,119.61,119.33,105.67,1.016,2.56,,119.58
 UPS,UPS,System2(중장기),확정,True,True,False,False,119.61,119.33,105.67,1.016,2.56,,119.58
 WAT,WAT,System1(단기),확정,True,True,False,False,487.7,485.52,437.54,1.014,14.31,,487.51
 WAT,WAT,System2(중장기),확정,True,True,False,False,487.7,485.52,437.54,1.014,14.31,,487.51
