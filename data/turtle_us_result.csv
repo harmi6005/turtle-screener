@@ -204,7 +204,7 @@ PNR,PNR,System1(단기),확정이탈,True,True,False,False,73.6,73.26,65.8,1.008
 PNR,PNR,System2(중장기),확정,True,True,False,False,73.6,73.26,64.64,1.008,2.16,,73.6
 MGM,MGM,System1(단기),확정,True,True,False,False,34.64,34.57,32.26,1.013,1.17,,34.65
 NI,NI,System1(단기),확정이탈,False,False,False,True,46.01,46.15,43.66,0.999,0.83,,46.15
-NI,NI,System2(중장기),확정,False,False,False,True,46.01,46.15,41.39,0.999,0.83,,46.15
+NI,NI,System2(중장기),확정이탈,False,False,False,True,46.01,46.15,41.39,0.999,0.83,,46.15
 STE,STE,System2(중장기),확정이탈,False,False,False,True,253.62,259.25,219.0,0.995,6.69,,259.6
 FERG,FERG,System1(단기),확정,False,False,False,True,261.28,265.29,227.21,0.994,7.98,,265.66
 FERG,FERG,System2(중장기),확정,False,False,False,True,261.28,265.29,217.87,0.994,7.98,,265.66
