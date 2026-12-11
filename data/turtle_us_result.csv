@@ -346,7 +346,7 @@ VMRK,VMRK,System1(단기),확정,True,True,False,False,67.19,66.89,62.64,1.004,1
 VMRK,VMRK,System2(중장기),확정,True,True,False,False,67.19,66.89,62.44,1.004,1.2,,67.13
 MO,MO,System1(단기),확정,False,False,False,True,78.5,79.97,73.12,0.992,1.68,,80.05
 MO,MO,System2(중장기),확정,False,False,False,True,78.5,79.97,73.12,0.992,1.68,,80.05
-BMY,BMY,System1(단기),확정,False,False,False,True,64.43,65.54,57.88,0.99,1.67,,65.16
+BMY,BMY,System1(단기),확정이탈,False,False,False,True,64.43,65.54,57.88,0.99,1.67,,65.16
 MSI,MSI,System1(단기),확정,True,True,False,False,568.78,566.62,517.29,1.014,11.43,,568.85
 MSI,MSI,System2(중장기),확정,True,True,False,False,568.78,566.62,495.0,1.014,11.43,,568.85
 PCG,PCG,System2(중장기),확정,True,True,False,False,14.76,14.74,12.85,1.012,0.33,,14.77
@@ -355,12 +355,12 @@ RTX,RTX,System2(중장기),확정,True,True,False,False,206.46,206.15,187.0,1.01
 ULTA,ULTA,System1(단기),확정이탈,True,True,False,False,675.46,674.04,613.3,1.014,19.24,,674.25
 ULTA,ULTA,System2(중장기),확정,True,True,False,False,675.46,674.04,613.3,1.014,19.24,,674.25
 UPS,UPS,System2(중장기),확정,True,True,False,False,119.61,119.33,105.67,1.016,2.56,,119.58
-WAT,WAT,System1(단기),확정,True,True,False,False,487.7,485.52,437.54,1.014,14.31,,487.51
+WAT,WAT,System1(단기),확정이탈,True,True,False,False,487.7,485.52,437.54,1.014,14.31,,487.51
 WAT,WAT,System2(중장기),확정,True,True,False,False,487.7,485.52,437.54,1.014,14.31,,487.51
 DD,DD,System1(단기),확정,False,False,False,True,157.52,158.87,144.14,0.992,4.54,,159.04
 DD,DD,System2(중장기),확정,False,False,False,True,157.52,158.87,143.49,0.992,4.54,,159.04
 EME,EME,System1(단기),확정,True,True,False,False,698.68,696.01,600.02,1.004,29.33,,698.85
-EMR,EMR,System1(단기),확정,False,False,False,True,169.85,171.39,150.04,0.993,5.72,,171.8
+EMR,EMR,System1(단기),확정이탈,False,False,False,True,169.85,171.39,150.04,0.993,5.72,,171.8
 EMR,EMR,System2(중장기),확정,False,False,False,True,169.85,171.39,150.04,0.993,5.72,,171.8
 JCI,JCI,System1(단기),확정이탈,True,True,False,False,149.09,148.46,128.67,1.004,5.2,,148.85
 NOC,NOC,System2(중장기),확정,True,True,False,False,573.96,573.02,508.06,1.002,13.78,,573.51
