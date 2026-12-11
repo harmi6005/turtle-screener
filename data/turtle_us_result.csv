@@ -20,8 +20,8 @@ AEP,AEP,System2(중장기),청산,False,False,True,False,124.07,131.55,124.15,0.
 AXP,AXP,System1(단기),청산,False,False,True,False,302.18,325.66,302.35,0.957,7.04,,
 AIG,AIG,System1(단기),청산,False,False,True,False,75.69,83.91,78.19,0.934,1.57,,
 AIG,AIG,System2(중장기),청산,False,False,True,False,75.69,83.91,78.19,0.934,1.57,,
-AWK,AWK,System1(단기),관심,False,False,False,True,158.11,159.3,150.18,0.995,3.07,,
-AWK,AWK,System2(중장기),관심,False,False,False,True,158.11,159.3,145.63,0.995,3.07,,
+AWK,AWK,System1(단기),탈락,False,False,False,True,158.11,159.3,150.18,0.995,3.07,,
+AWK,AWK,System2(중장기),탈락,False,False,False,True,158.11,159.3,145.63,0.995,3.07,,
 AMP,AMP,System1(단기),청산,False,False,True,False,475.03,524.78,483.88,0.937,12.59,,
 AMP,AMP,System2(중장기),청산,False,False,True,False,475.03,537.95,478.92,0.914,12.59,,
 AON,AON,System1(단기),청산,False,False,True,False,321.5,351.34,331.1,0.941,7.68,,
@@ -319,8 +319,8 @@ WDAY,WDAY,System1(단기),청산,False,False,True,False,166.35,199.85,166.0,0.86
 WDAY,WDAY,System2(중장기),청산,False,False,True,False,166.35,212.91,166.0,0.81,7.89,,
 XEL,XEL,System1(단기),청산,False,False,True,False,77.9,82.96,78.73,0.954,1.19,,
 XEL,XEL,System2(중장기),청산,False,False,True,False,77.9,82.96,78.73,0.954,1.19,,
-YUM,YUM,System1(단기),관심,False,False,False,True,167.96,170.83,162.49,0.99,3.16,,
-YUM,YUM,System2(중장기),관심,False,False,False,True,167.96,170.83,156.01,0.99,3.16,,
+YUM,YUM,System1(단기),탈락,False,False,False,True,167.96,170.83,162.49,0.99,3.16,,
+YUM,YUM,System2(중장기),탈락,False,False,False,True,167.96,170.83,156.01,0.99,3.16,,
 HSY,HSY,System1(단기),확정,False,False,False,True,183.56,183.98,171.66,0.999,5.03,,184.21
 HSY,HSY,System2(중장기),확정,False,False,False,True,183.56,183.98,168.26,0.999,5.03,,184.21
 LYV,LYV,System1(단기),확정,False,False,False,True,192.35,193.93,175.7,1.0,4.59,,193.93
@@ -335,7 +335,7 @@ REGN,REGN,System2(중장기),확정,True,True,False,False,1040.6,1037.96,897.38,
 ADP,ADP,System1(단기),확정,True,True,False,False,325.48,324.46,298.62,1.004,6.08,,325.96
 ADP,ADP,System2(중장기),확정,True,True,False,False,325.48,324.46,295.43,1.004,6.08,,325.96
 STZ,STZ,System1(단기),확정,True,True,False,False,149.18,148.59,136.2,1.005,3.49,,148.84
-CPAY,CPAY,System1(단기),확정,False,False,False,True,469.01,471.29,428.8,0.999,11.59,,473.0
+CPAY,CPAY,System1(단기),확정이탈,False,False,False,True,469.01,471.29,428.8,0.999,11.59,,473.0
 FDS,FDS,System1(단기),확정이탈,True,True,False,False,338.82,338.07,309.14,1.003,9.36,,338.86
 KHC,KHC,System2(중장기),확정,False,False,False,True,26.19,26.27,23.4,1.0,0.74,,26.3
 MCD,MCD,System1(단기),확정,True,True,False,False,287.05,286.42,269.12,1.006,5.78,,287.58
