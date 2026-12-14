@@ -344,7 +344,7 @@ O,O,System2(중장기),확정,True,True,False,False,60.68,60.52,56.97,1.005,0.87
 SYY,SYY,System2(중장기),확정,True,True,False,False,84.48,84.06,74.74,1.007,1.63,,84.43
 VMRK,VMRK,System1(단기),확정,True,True,False,False,67.19,66.89,62.64,1.004,1.2,,67.13
 VMRK,VMRK,System2(중장기),확정,True,True,False,False,67.19,66.89,62.44,1.004,1.2,,67.13
-MO,MO,System1(단기),확정,False,False,False,True,78.5,79.97,73.12,0.992,1.68,,80.05
+MO,MO,System1(단기),확정이탈,False,False,False,True,78.5,79.97,73.12,0.992,1.68,,80.05
 MO,MO,System2(중장기),확정,False,False,False,True,78.5,79.97,73.12,0.992,1.68,,80.05
 BMY,BMY,System1(단기),확정이탈,False,False,False,True,64.43,65.54,57.88,0.99,1.67,,65.16
 MSI,MSI,System1(단기),확정,True,True,False,False,568.78,566.62,517.29,1.014,11.43,,568.85
@@ -365,7 +365,7 @@ EMR,EMR,System2(중장기),확정,False,False,False,True,169.85,171.39,150.04,0.
 JCI,JCI,System1(단기),확정이탈,True,True,False,False,149.09,148.46,128.67,1.004,5.2,,148.85
 NOC,NOC,System2(중장기),확정,True,True,False,False,573.96,573.02,508.06,1.002,13.78,,573.51
 NRG,NRG,System1(단기),확정,False,False,False,True,103.62,104.0,86.75,0.997,4.94,,104.33
-NXPI,NXPI,System1(단기),확정,True,True,False,False,275.11,274.21,227.09,1.004,14.26,,275.18
+NXPI,NXPI,System1(단기),확정이탈,True,True,False,False,275.11,274.21,227.09,1.004,14.26,,275.18
 NXPI,NXPI,System2(중장기),확정,True,True,False,False,275.11,274.21,227.09,1.004,14.26,,275.18
 PWR,PWR,System1(단기),확정,True,True,False,False,690.65,689.95,539.65,1.005,36.89,,690.23
 TSLA,TSLA,System2(중장기),확정이탈,False,False,False,True,425.27,427.86,338.15,0.997,19.96,,429.08
