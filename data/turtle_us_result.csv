@@ -326,7 +326,7 @@ HSY,HSY,System2(중장기),확정,False,False,False,True,183.56,183.98,168.26,0.
 LYV,LYV,System1(단기),확정,False,False,False,True,192.35,193.93,175.7,1.0,4.59,,193.93
 LYV,LYV,System2(중장기),확정,False,False,False,True,192.35,193.93,171.65,1.0,4.59,,193.93
 NWS,NWS,System1(단기),확정,True,True,False,False,30.4,30.32,28.12,1.009,0.75,,30.66
-SPGI,SPGI,System1(단기),확정,False,False,False,True,478.61,480.62,444.69,0.997,10.12,,481.15
+SPGI,SPGI,System1(단기),확정이탈,False,False,False,True,478.61,480.62,444.69,0.997,10.12,,481.15
 AKAM,AKAM,System1(단기),확정,True,True,False,False,110.17,110.14,85.32,1.022,5.13,,110.42
 NDAQ,NDAQ,System1(단기),확정,False,False,False,True,113.55,113.67,104.21,0.999,2.35,,113.98
 NDAQ,NDAQ,System2(중장기),확정,False,False,False,True,113.55,113.67,102.32,0.999,2.35,,113.98
