@@ -1,4 +1,4 @@
-﻿code,name,system,signal,entry_signal,fresh_entry_signal,exit_signal,watch_signal,close,n_high,n_low,n_high_ratio,atr,high,entry_price
+code,name,system,signal,entry_signal,fresh_entry_signal,exit_signal,watch_signal,close,n_high,n_low,n_high_ratio,atr,high,entry_price
 MMM,MMM,System1(단기),청산,False,False,True,False,183.37,194.5,184.34,0.963,4.19,,
 AOS,AOS,System1(단기),청산,False,False,True,False,63.58,68.25,63.44,0.952,1.73,,
 AFL,AFL,System1(단기),청산,False,False,True,False,112.22,128.71,117.0,0.886,2.63,,
@@ -122,7 +122,7 @@ HPQ,HPQ,System1(단기),청산,False,False,True,False,28.32,32.79,28.28,0.866,1.
 IDXX,IDXX,System1(단기),청산,False,False,True,False,697.05,734.13,700.02,0.977,17.73,,
 ITW,ITW,System1(단기),청산,False,False,True,False,273.63,293.86,273.75,0.94,6.12,,
 ITW,ITW,System2(중장기),청산,False,False,True,False,273.63,297.17,272.89,0.93,6.12,,
-INCY,INCY,System1(단기),진입,True,True,False,False,124.49,124.13,114.49,1.01,3.78,,
+INCY,INCY,System1(단기),확정,True,True,False,False,124.49,124.13,114.49,1.01,3.78,,124.39
 INCY,INCY,System2(중장기),관심,False,False,False,True,124.49,126.14,114.28,0.994,3.78,,
 JKHY,JKHY,System1(단기),청산,False,False,True,False,153.82,182.95,152.1,0.842,5.76,,
 JKHY,JKHY,System2(중장기),청산,False,False,True,False,153.82,184.32,152.1,0.836,5.76,,
