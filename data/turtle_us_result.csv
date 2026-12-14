@@ -332,7 +332,7 @@ NDAQ,NDAQ,System1(단기),확정,False,False,False,True,113.55,113.67,104.21,0.9
 NDAQ,NDAQ,System2(중장기),확정,False,False,False,True,113.55,113.67,102.32,0.999,2.35,,113.98
 REGN,REGN,System1(단기),확정,True,True,False,False,1040.6,1037.96,916.33,1.004,27.28,,1039.68
 REGN,REGN,System2(중장기),확정,True,True,False,False,1040.6,1037.96,897.38,1.004,27.28,,1039.68
-ADP,ADP,System1(단기),확정,True,True,False,False,325.48,324.46,298.62,1.004,6.08,,325.96
+ADP,ADP,System1(단기),확정이탈,True,True,False,False,325.48,324.46,298.62,1.004,6.08,,325.96
 ADP,ADP,System2(중장기),확정,True,True,False,False,325.48,324.46,295.43,1.004,6.08,,325.96
 STZ,STZ,System1(단기),확정,True,True,False,False,149.18,148.59,136.2,1.005,3.49,,148.84
 CPAY,CPAY,System1(단기),확정이탈,False,False,False,True,469.01,471.29,428.8,0.999,11.59,,473.0
