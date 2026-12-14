@@ -244,7 +244,7 @@ PWR,PWR,System1(단기),확정,True,True,False,False,690.65,689.95,539.65,1.005,
 VST,VST,System1(단기),확정,False,False,False,True,135.44,136.73,114.85,0.997,6.44,,136.87
 PNR,PNR,System2(중장기),확정,True,True,False,False,73.6,73.26,64.64,1.008,2.16,,73.6
 MGM,MGM,System1(단기),확정,True,True,False,False,34.64,34.57,32.26,1.013,1.17,,34.65
-FERG,FERG,System1(단기),확정,False,False,False,True,261.28,265.29,227.21,0.994,7.98,,265.66
+FERG,FERG,System1(단기),확정이탈,False,False,False,True,261.28,265.29,227.21,0.994,7.98,,265.66
 FERG,FERG,System2(중장기),확정,False,False,False,True,261.28,265.29,217.87,0.994,7.98,,265.66
 TYL,TYL,System2(중장기),확정,True,True,False,False,426.44,425.75,324.7,1.027,15.16,,426.0
 MRNA,MRNA,System2(중장기),확정,False,False,False,True,247.9,254.48,179.53,0.997,21.48,,254.79
