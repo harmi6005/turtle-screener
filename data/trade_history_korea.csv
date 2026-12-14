@@ -90,3 +90,4 @@ code,system,direction,last_result,skip_active,skip_price
 004170,System1(단기),long,loss,False,
 406820,System1(단기),long,loss,False,
 024110,System1(단기),long,loss,False,
+071050,System1(단기),long,loss,False,
