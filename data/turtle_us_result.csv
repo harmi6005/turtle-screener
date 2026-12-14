@@ -376,7 +376,7 @@ FERG,FERG,System1(단기),확정,False,False,False,True,261.28,265.29,227.21,0.9
 FERG,FERG,System2(중장기),확정,False,False,False,True,261.28,265.29,217.87,0.994,7.98,,265.66
 ALL,ALL,System2(중장기),확정이탈,True,True,False,False,271.56,270.69,224.75,1.038,6.19,,271.89
 TYL,TYL,System2(중장기),확정,True,True,False,False,426.44,425.75,324.7,1.027,15.16,,426.0
-FDS,FDS,System2(중장기),확정,False,False,False,True,344.03,345.66,271.38,0.999,12.25,,346.2
+FDS,FDS,System2(중장기),확정이탈,False,False,False,True,344.03,345.66,271.38,0.999,12.25,,346.2
 MRNA,MRNA,System2(중장기),확정,False,False,False,True,247.9,254.48,179.53,0.997,21.48,,254.79
 AVY,AVY,System2(중장기),확정이탈,False,False,False,True,185.48,187.43,164.1,0.996,3.84,,187.48
 MSCI,MSCI,System2(중장기),확정,False,False,False,True,637.53,640.55,549.18,0.995,13.58,,641.89
