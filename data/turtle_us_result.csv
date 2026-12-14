@@ -17,8 +17,8 @@ AEE,AEE,System1(단기),청산,False,False,True,False,105.45,115.16,105.12,0.916
 AEE,AEE,System2(중장기),청산,False,False,True,False,105.45,115.16,105.12,0.916,1.9,,
 AIG,AIG,System1(단기),청산,False,False,True,False,74.96,83.9,74.34,0.894,1.53,,
 AIG,AIG,System2(중장기),청산,False,False,True,False,74.96,83.91,74.34,0.894,1.53,,
-AWK,AWK,System1(단기),관심,False,False,False,True,159.07,160.02,150.18,0.996,3.0,,
-AWK,AWK,System2(중장기),관심,False,False,False,True,159.07,160.02,145.63,0.996,3.0,,
+AWK,AWK,System1(단기),확정,False,False,False,True,159.07,160.02,150.18,0.996,3.0,,160.07
+AWK,AWK,System2(중장기),확정,False,False,False,True,159.07,160.02,145.63,0.996,3.0,,160.07
 AON,AON,System1(단기),청산,False,False,True,False,322.23,351.34,319.24,0.92,7.35,,
 AON,AON,System2(중장기),청산,False,False,True,False,322.23,351.34,319.24,0.92,7.35,,
 APO,APO,System1(단기),청산,False,False,True,False,110.57,127.49,110.81,0.874,4.44,,
@@ -49,8 +49,8 @@ AVGO,AVGO,System1(단기),관심,False,False,False,True,360.86,369.26,300.75,0.9
 BR,BR,System1(단기),관심,False,False,False,True,196.4,199.9,172.89,0.998,5.14,,
 BR,BR,System2(중장기),관심,False,False,False,True,196.4,199.9,172.89,0.998,5.14,,
 CARR,CARR,System1(단기),청산,False,False,True,False,50.57,57.17,50.14,0.887,1.89,,
-CASY,CASY,System1(단기),관심,False,False,False,True,752.06,756.99,672.88,0.993,21.9,,
-CASY,CASY,System2(중장기),관심,False,False,False,True,752.06,756.99,672.88,0.993,21.9,,
+CASY,CASY,System1(단기),탈락,False,False,False,True,752.06,756.99,672.88,0.993,21.9,,
+CASY,CASY,System2(중장기),탈락,False,False,False,True,752.06,756.99,672.88,0.993,21.9,,
 COR,COR,System1(단기),관심,False,False,False,True,360.58,365.51,342.46,0.998,8.08,,
 COR,COR,System2(중장기),관심,False,False,False,True,360.58,365.51,335.9,0.998,8.08,,
 CNC,CNC,System1(단기),청산,False,False,True,False,60.06,75.97,60.33,0.809,2.99,,
