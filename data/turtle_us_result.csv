@@ -42,7 +42,7 @@ BNY,BNY,System1(단기),청산,False,False,True,False,138.15,154.07,137.95,0.905
 BNY,BNY,System2(중장기),청산,False,False,True,False,138.15,155.05,137.95,0.899,3.75,,
 BA,BA,System1(단기),청산,False,False,True,False,151.57,177.8,157.31,0.866,5.46,,
 BA,BA,System2(중장기),청산,False,False,True,False,151.57,201.4,155.56,0.765,5.46,,
-BSX,BSX,System1(단기),관심,False,False,False,True,45.36,45.7,42.56,0.994,1.43,,
+BSX,BSX,System1(단기),탈락,False,False,False,True,45.36,45.7,42.56,0.994,1.43,,
 BMY,BMY,System1(단기),청산,False,False,True,False,54.69,65.54,59.69,0.848,1.96,,
 BMY,BMY,System2(중장기),청산,False,False,True,False,54.69,65.54,57.88,0.848,1.96,,
 AVGO,AVGO,System1(단기),관심,False,False,False,True,360.86,369.26,300.75,0.992,19.54,,
