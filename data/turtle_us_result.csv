@@ -233,7 +233,7 @@ RTX,RTX,System2(중장기),확정,True,True,False,False,206.46,206.15,187.0,1.01
 ULTA,ULTA,System2(중장기),확정,True,True,False,False,675.46,674.04,613.3,1.014,19.24,,674.25
 UPS,UPS,System2(중장기),확정,True,True,False,False,119.61,119.33,105.67,1.016,2.56,,119.58
 WAT,WAT,System2(중장기),확정,True,True,False,False,487.7,485.52,437.54,1.014,14.31,,487.51
-DD,DD,System1(단기),확정,False,False,False,True,157.52,158.87,144.14,0.992,4.54,,159.04
+DD,DD,System1(단기),확정이탈,False,False,False,True,157.52,158.87,144.14,0.992,4.54,,159.04
 DD,DD,System2(중장기),확정,False,False,False,True,157.52,158.87,143.49,0.992,4.54,,159.04
 EME,EME,System1(단기),확정,True,True,False,False,698.68,696.01,600.02,1.004,29.33,,698.85
 EMR,EMR,System2(중장기),확정,False,False,False,True,169.85,171.39,150.04,0.993,5.72,,171.8
