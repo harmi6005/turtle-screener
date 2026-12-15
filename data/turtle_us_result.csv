@@ -211,7 +211,7 @@ WFC,WFC,System1(단기),청산,False,False,True,False,75.56,86.86,75.54,0.877,2.
 WFC,WFC,System2(중장기),청산,False,False,True,False,75.56,89.05,75.54,0.855,2.12,,
 WSM,WSM,System1(단기),청산,False,False,True,False,181.33,263.24,180.4,0.699,9.36,,
 WSM,WSM,System2(중장기),청산,False,False,True,False,181.33,274.45,180.4,0.671,9.36,,
-HSY,HSY,System1(단기),확정,False,False,False,True,183.56,183.98,171.66,0.999,5.03,,184.21
+HSY,HSY,System1(단기),확정이탈,False,False,False,True,183.56,183.98,171.66,0.999,5.03,,184.21
 HSY,HSY,System2(중장기),확정,False,False,False,True,183.56,183.98,168.26,0.999,5.03,,184.21
 NWS,NWS,System1(단기),확정,True,True,False,False,30.4,30.32,28.12,1.009,0.75,,30.66
 AKAM,AKAM,System1(단기),확정,True,True,False,False,110.17,110.14,85.32,1.022,5.13,,110.42
