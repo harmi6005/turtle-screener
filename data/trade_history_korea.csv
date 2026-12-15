@@ -94,3 +94,4 @@ code,system,direction,last_result,skip_active,skip_price
 003475,System1(단기),long,loss,False,
 009150,System1(단기),long,loss,False,
 298000,System1(단기),long,loss,False,
+065680,System1(단기),long,loss,False,
