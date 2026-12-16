@@ -552,7 +552,7 @@ WAT,WAT,System2(중장기),확정,True,True,False,False,487.7,485.52,437.54,1.01
 DD,DD,System2(중장기),확정,False,False,False,True,157.52,158.87,143.49,0.992,4.54,,159.04
 EME,EME,System1(단기),확정,True,True,False,False,698.68,696.01,600.02,1.004,29.33,,698.85
 EMR,EMR,System2(중장기),확정,False,False,False,True,169.85,171.39,150.04,0.993,5.72,,171.8
-NOC,NOC,System2(중장기),확정,True,True,False,False,573.96,573.02,508.06,1.002,13.78,,573.51
+NOC,NOC,System2(중장기),확정이탈,True,True,False,False,573.96,573.02,508.06,1.002,13.78,,573.51
 NRG,NRG,System1(단기),확정,False,False,False,True,103.62,104.0,86.75,0.997,4.94,,104.33
 NXPI,NXPI,System2(중장기),확정,True,True,False,False,275.11,274.21,227.09,1.004,14.26,,275.18
 VST,VST,System1(단기),확정,False,False,False,True,135.44,136.73,114.85,0.997,6.44,,136.87
