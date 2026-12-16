@@ -82,7 +82,7 @@ XYZ,XYZ,System1(단기),청산,False,False,True,False,73.5,83.27,72.18,0.885,3.5
 BA,BA,System1(단기),청산,False,False,True,False,148.86,177.8,149.62,0.845,5.18,,
 BA,BA,System2(중장기),청산,False,False,True,False,148.86,196.93,149.62,0.763,5.18,,
 BKNG,BKNG,System1(단기),청산,False,False,True,False,147.25,158.92,146.04,0.928,5.43,,
-BSX,BSX,System1(단기),관심,False,False,False,True,45.97,46.12,42.56,0.997,1.46,,
+BSX,BSX,System1(단기),확정,False,False,False,True,45.97,46.12,42.56,0.997,1.46,,46.16
 BMY,BMY,System1(단기),청산,False,False,True,False,53.51,65.54,53.07,0.821,1.89,,
 BMY,BMY,System2(중장기),청산,False,False,True,False,53.51,65.54,53.07,0.821,1.89,,
 BRO,BRO,System1(단기),청산,False,False,True,False,72.54,78.88,71.82,0.92,2.04,,
