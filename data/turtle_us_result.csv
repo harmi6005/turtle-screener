@@ -13,7 +13,7 @@ AMT,AMT,System1(단기),관심,False,False,False,True,195.19,196.84,181.0,0.997,
 AWK,AWK,System1(단기),청산,False,False,True,False,151.81,160.49,152.52,0.949,3.06,,
 AON,AON,System1(단기),청산,False,False,True,False,313.05,351.34,310.45,0.892,7.1,,
 AON,AON,System2(중장기),청산,False,False,True,False,313.05,351.34,310.45,0.892,7.1,,
-ANET,ANET,System2(중장기),관심,False,False,False,True,214.87,217.41,154.51,0.993,12.21,,
+ANET,ANET,System2(중장기),확정,False,False,False,True,214.87,217.41,154.51,0.993,12.21,,217.49
 AJG,AJG,System1(단기),청산,False,False,True,False,274.33,297.22,270.66,0.927,7.09,,
 AJG,AJG,System2(중장기),청산,False,False,True,False,274.33,297.22,270.66,0.927,7.09,,
 AVY,AVY,System1(단기),청산,False,False,True,False,171.75,191.79,169.95,0.898,3.98,,
