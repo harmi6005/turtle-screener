@@ -18,7 +18,7 @@ AJG,AJG,System1(단기),청산,False,False,True,False,274.33,297.22,270.66,0.927
 AJG,AJG,System2(중장기),청산,False,False,True,False,274.33,297.22,270.66,0.927,7.09,,
 AVY,AVY,System1(단기),청산,False,False,True,False,171.75,191.79,169.95,0.898,3.98,,
 AVY,AVY,System2(중장기),청산,False,False,True,False,171.75,194.29,169.95,0.886,3.98,,
-AXON,AXON,System1(단기),관심,False,False,False,True,407.3,411.04,337.36,0.993,22.2,,
+AXON,AXON,System1(단기),확정,False,False,False,True,407.3,411.04,337.36,0.993,22.2,,411.5
 AVGO,AVGO,System2(중장기),확정,True,True,False,False,381.33,380.84,278.0,1.006,19.8,,382.14
 BRO,BRO,System1(단기),청산,False,False,True,False,71.11,78.88,70.54,0.906,2.02,,
 BRO,BRO,System2(중장기),청산,False,False,True,False,71.11,78.88,70.54,0.906,2.02,,
