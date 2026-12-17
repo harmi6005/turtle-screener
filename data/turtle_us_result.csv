@@ -1,4 +1,4 @@
-﻿code,name,system,signal,entry_signal,fresh_entry_signal,exit_signal,watch_signal,close,n_high,n_low,n_high_ratio,atr,high,entry_price
+code,name,system,signal,entry_signal,fresh_entry_signal,exit_signal,watch_signal,close,n_high,n_low,n_high_ratio,atr,high,entry_price
 AOS,AOS,System1(단기),청산,False,False,True,False,59.7,68.25,59.29,0.877,1.73,,
 AOS,AOS,System2(중장기),청산,False,False,True,False,59.7,68.25,59.29,0.877,1.73,,
 ACN,ACN,System1(단기),청산,False,False,True,False,214.6,265.05,213.08,0.851,11.13,,
@@ -19,7 +19,7 @@ AJG,AJG,System2(중장기),청산,False,False,True,False,274.33,297.22,270.66,0.
 AVY,AVY,System1(단기),청산,False,False,True,False,171.75,191.79,169.95,0.898,3.98,,
 AVY,AVY,System2(중장기),청산,False,False,True,False,171.75,194.29,169.95,0.886,3.98,,
 AXON,AXON,System1(단기),관심,False,False,False,True,407.3,411.04,337.36,0.993,22.2,,
-AVGO,AVGO,System2(중장기),진입,True,True,False,False,381.33,380.84,278.0,1.006,19.8,,
+AVGO,AVGO,System2(중장기),확정,True,True,False,False,381.33,380.84,278.0,1.006,19.8,,382.14
 BRO,BRO,System1(단기),청산,False,False,True,False,71.11,78.88,70.54,0.906,2.02,,
 BRO,BRO,System2(중장기),청산,False,False,True,False,71.11,78.88,70.54,0.906,2.02,,
 BF-B,BF-B,System1(단기),청산,False,False,True,False,27.1,31.3,27.22,0.872,0.93,,
@@ -35,8 +35,8 @@ CASY,CASY,System2(중장기),관심,False,False,False,True,750.69,766.93,672.88,
 CBOE,CBOE,System1(단기),청산,False,False,True,False,364.48,391.37,362.11,0.94,10.75,,
 CMG,CMG,System1(단기),청산,False,False,True,False,34.44,41.03,35.44,0.851,1.36,,
 CMG,CMG,System2(중장기),청산,False,False,True,False,34.44,41.03,35.08,0.851,1.36,,
-CSCO,CSCO,System1(단기),진입,True,True,False,False,124.9,124.49,104.93,1.011,4.93,,
-CSCO,CSCO,System2(중장기),진입,True,True,False,False,124.9,124.49,89.99,1.011,4.93,,
+CSCO,CSCO,System1(단기),확정,True,True,False,False,124.9,124.49,104.93,1.011,4.93,,124.98
+CSCO,CSCO,System2(중장기),확정,True,True,False,False,124.9,124.49,89.99,1.011,4.93,,124.98
 CLX,CLX,System1(단기),청산,False,False,True,False,109.08,115.67,108.25,0.951,2.85,,
 CME,CME,System1(단기),청산,False,False,True,False,306.09,323.17,306.47,0.956,5.33,,
 CMS,CMS,System1(단기),청산,False,False,True,False,68.17,72.04,67.76,0.955,1.15,,
@@ -53,10 +53,10 @@ DHI,DHI,System1(단기),청산,False,False,True,False,133.24,158.58,131.2,0.84,4
 DHI,DHI,System2(중장기),청산,False,False,True,False,133.24,161.11,131.2,0.827,4.72,,
 DUK,DUK,System1(단기),청산,False,False,True,False,124.18,133.12,123.32,0.939,1.93,,
 DUK,DUK,System2(중장기),청산,False,False,True,False,124.18,133.12,123.32,0.939,1.93,,
-ECHO,ECHO,System1(단기),진입,True,True,False,False,100.36,100.08,89.81,1.013,4.52,,
+ECHO,ECHO,System1(단기),확정,True,True,False,False,100.36,100.08,89.81,1.013,4.52,,100.36
 EQT,EQT,System1(단기),청산,False,False,True,False,45.54,53.23,45.43,0.864,1.44,,
 EQT,EQT,System2(중장기),청산,False,False,True,False,45.54,57.12,45.43,0.805,1.44,,
-EQIX,EQIX,System1(단기),진입,True,True,False,False,1051.57,1048.99,976.4,1.014,31.57,,
+EQIX,EQIX,System1(단기),확정,True,True,False,False,1051.57,1048.99,976.4,1.014,31.57,,1052.54
 EQIX,EQIX,System2(중장기),관심,False,False,False,True,1051.57,1073.75,950.81,0.991,31.57,,
 EG,EG,System1(단기),청산,False,False,True,False,386.96,435.59,383.04,0.889,8.47,,
 EG,EG,System2(중장기),청산,False,False,True,False,386.96,435.67,383.04,0.889,8.47,,
@@ -111,7 +111,7 @@ MDLZ,MDLZ,System2(중장기),청산,False,False,True,False,62.47,68.92,62.18,0.9
 NDSN,NDSN,System1(단기),청산,False,False,True,False,314.45,340.68,316.51,0.964,9.88,,
 NSC,NSC,System1(단기),청산,False,False,True,False,310.54,343.34,308.76,0.909,7.01,,
 NSC,NSC,System2(중장기),청산,False,False,True,False,310.54,346.24,308.76,0.902,7.01,,
-NRG,NRG,System1(단기),진입,True,True,False,False,106.26,105.91,95.38,1.014,4.89,,
+NRG,NRG,System1(단기),확정,True,True,False,False,106.26,105.91,95.38,1.014,4.89,,106.33
 NVR,NVR,System1(단기),청산,False,False,True,False,4932.22,6069.99,4860.0,0.813,190.43,,
 NVR,NVR,System2(중장기),청산,False,False,True,False,4932.22,6554.36,4860.0,0.753,190.43,,
 OTIS,OTIS,System1(단기),청산,False,False,True,False,68.8,80.6,67.73,0.855,1.72,,
@@ -127,7 +127,7 @@ PTC,PTC,System1(단기),관심,False,False,False,True,196.63,197.15,196.04,0.998
 PTC,PTC,System2(중장기),관심,False,False,False,True,196.63,197.15,194.76,0.998,0.77,,
 PHM,PHM,System1(단기),청산,False,False,True,False,115.26,135.4,113.12,0.853,4.22,,
 PHM,PHM,System2(중장기),청산,False,False,True,False,115.26,139.55,113.12,0.827,4.22,,
-RDDT,RDDT,System1(단기),진입,True,True,False,False,101.99,101.73,88.45,1.008,4.97,,
+RDDT,RDDT,System1(단기),확정,True,True,False,False,101.99,101.73,88.45,1.008,4.97,,102.06
 O,O,System1(단기),청산,False,False,True,False,58.33,60.83,57.87,0.96,0.89,,
 REG,REG,System1(단기),청산,False,False,True,False,72.72,75.91,72.12,0.96,1.37,,
 RCL,RCL,System1(단기),청산,False,False,True,False,304.98,345.81,305.0,0.887,11.33,,
