@@ -100,8 +100,8 @@ CAH,CAH,System2(중장기),청산,False,False,True,False,265.62,286.29,261.39,0.
 CCL,CCL,System1(단기),청산,False,False,True,False,28.45,30.52,28.13,0.935,1.05,,
 CARR,CARR,System1(단기),청산,False,False,True,False,49.26,57.17,48.88,0.877,1.87,,
 CARR,CARR,System2(중장기),청산,False,False,True,False,49.26,57.75,48.88,0.868,1.87,,
-CASY,CASY,System1(단기),관심,False,False,False,True,757.58,766.93,672.88,0.997,22.33,,
-CASY,CASY,System2(중장기),관심,False,False,False,True,757.58,766.93,672.88,0.997,22.33,,
+CASY,CASY,System1(단기),탈락,False,False,False,True,757.58,766.93,672.88,0.997,22.33,,
+CASY,CASY,System2(중장기),탈락,False,False,False,True,757.58,766.93,672.88,0.997,22.33,,
 CBRE,CBRE,System1(단기),청산,False,False,True,False,131.82,141.34,130.02,0.933,4.04,,
 CNC,CNC,System1(단기),청산,False,False,True,False,60.3,74.12,58.24,0.816,2.93,,
 CNC,CNC,System2(중장기),청산,False,False,True,False,60.3,78.08,58.24,0.775,2.93,,
@@ -429,7 +429,7 @@ SPGI,SPGI,System1(단기),청산,False,False,True,False,449.71,481.19,438.95,0.9
 SPGI,SPGI,System2(중장기),청산,False,False,True,False,449.71,484.95,437.41,0.927,11.04,,
 CRM,CRM,System1(단기),청산,False,False,True,False,156.43,211.0,159.56,0.758,8.41,,
 CRM,CRM,System2(중장기),청산,False,False,True,False,156.43,252.42,159.56,0.634,8.41,,
-SBAC,SBAC,System1(단기),관심,False,False,False,True,184.3,186.57,173.26,0.99,5.05,,
+SBAC,SBAC,System1(단기),탈락,False,False,False,True,184.3,186.57,173.26,0.99,5.05,,
 SLB,SLB,System1(단기),청산,False,False,True,False,41.77,50.33,41.69,0.844,1.55,,
 SLB,SLB,System2(중장기),청산,False,False,True,False,41.77,54.28,41.69,0.782,1.55,,
 NOW,NOW,System1(단기),청산,False,False,True,False,74.65,99.0,75.48,0.779,4.09,,
@@ -534,7 +534,7 @@ ZBRA,ZBRA,System1(단기),청산,False,False,True,False,307.63,335.0,301.52,0.92
 ZBH,ZBH,System1(단기),청산,False,False,True,False,104.65,111.2,103.16,0.942,2.99,,
 ZTS,ZTS,System1(단기),청산,False,False,True,False,77.44,86.58,76.4,0.899,2.71,,
 ZTS,ZTS,System2(중장기),청산,False,False,True,False,77.44,89.29,76.4,0.871,2.71,,
-AWK,AWK,System1(단기),확정,False,False,False,True,159.07,160.02,150.18,0.996,3.0,,160.07
+AWK,AWK,System1(단기),확정이탈,False,False,False,True,159.07,160.02,150.18,0.996,3.0,,160.07
 AWK,AWK,System2(중장기),확정,False,False,False,True,159.07,160.02,145.63,0.996,3.0,,160.07
 INCY,INCY,System1(단기),확정,True,True,False,False,124.49,124.13,114.49,1.01,3.78,,124.39
 DIS,DIS,System2(중장기),확정,False,False,False,True,132.94,133.89,116.13,0.994,2.96,,134.28
