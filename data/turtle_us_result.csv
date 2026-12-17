@@ -117,7 +117,7 @@ NVR,NVR,System2(중장기),청산,False,False,True,False,4932.22,6554.36,4860.0,
 OTIS,OTIS,System1(단기),청산,False,False,True,False,68.8,80.6,67.73,0.855,1.72,,
 OTIS,OTIS,System2(중장기),청산,False,False,True,False,68.8,80.72,67.73,0.854,1.72,,
 PCAR,PCAR,System1(단기),청산,False,False,True,False,103.88,115.7,102.8,0.9,3.28,,
-PLTR,PLTR,System1(단기),관심,False,False,False,True,191.93,192.22,173.11,0.999,9.03,,
+PLTR,PLTR,System1(단기),확정,False,False,False,True,191.93,192.22,173.11,0.999,9.03,,192.33
 PNR,PNR,System1(단기),청산,False,False,True,False,65.37,74.14,64.15,0.883,1.9,,
 PNR,PNR,System2(중장기),청산,False,False,True,False,65.37,74.14,64.15,0.883,1.9,,
 PM,PM,System1(단기),청산,False,False,True,False,179.13,194.04,176.59,0.925,4.83,,
