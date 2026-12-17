@@ -100,3 +100,4 @@ code,system,direction,last_result,skip_active,skip_price
 011070,System1(단기),long,loss,False,
 000100,System2(중장기),long,loss,False,
 047050,System1(단기),long,loss,False,
+068930,System1(단기),long,loss,False,
