@@ -34,7 +34,7 @@ PCAR,PCAR,System1(단기),청산,False,False,True,False,101.22,115.7,102.61,0.88
 PLD,PLD,System1(단기),확정,True,True,False,False,129.4,129.38,123.27,1.001,2.43,,129.42
 PTC,PTC,System1(단기),관심,False,False,False,True,196.64,197.15,196.04,0.999,0.75,,
 PTC,PTC,System2(중장기),관심,False,False,False,True,196.64,197.15,194.76,0.999,0.75,,
-RVTY,RVTY,System1(단기),관심,False,False,False,True,158.77,160.0,144.49,0.997,5.17,,
+RVTY,RVTY,System1(단기),탈락,False,False,False,True,158.77,160.0,144.49,0.997,5.17,,
 SBAC,SBAC,System1(단기),탈락,False,False,False,True,184.52,185.91,174.99,0.993,4.78,,
 STX,STX,System1(단기),관심,False,False,False,True,623.96,634.82,494.0,0.993,45.04,,
 TMO,TMO,System1(단기),확정,False,False,False,True,708.11,717.14,651.91,0.993,19.55,,718.0
