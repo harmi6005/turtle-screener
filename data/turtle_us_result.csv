@@ -6,7 +6,7 @@ AVGO,AVGO,System1(단기),탈락,False,False,False,True,384.96,389.64,300.75,0.9
 AVGO,AVGO,System2(중장기),탈락,False,False,False,True,384.96,389.64,278.0,0.992,19.27,,
 CHRW,CHRW,System1(단기),관심,False,False,False,True,148.22,149.49,133.21,0.994,5.64,,
 CDNS,CDNS,System1(단기),확정,False,False,False,True,322.3,324.65,285.55,0.997,13.93,,325.18
-CCL,CCL,System2(중장기),관심,False,False,False,True,30.42,31.41,26.49,0.994,1.06,,
+CCL,CCL,System2(중장기),확정,False,False,False,True,30.42,31.41,26.49,0.994,1.06,,31.43
 CTAS,CTAS,System1(단기),관심,False,False,False,True,225.41,229.07,213.87,0.994,5.08,,
 COHR,COHR,System1(단기),탈락,False,False,False,True,286.67,289.14,218.67,0.993,23.61,,
 STZ,STZ,System1(단기),청산,False,False,True,False,135.28,149.47,135.26,0.907,3.51,,
