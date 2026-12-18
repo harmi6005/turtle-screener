@@ -24,7 +24,7 @@ DPZ,DPZ,System2(중장기),확정,True,True,False,False,371.05,369.81,340.34,1.0
 EQIX,EQIX,System2(중장기),관심,False,False,False,True,1059.05,1073.75,950.81,0.996,31.14,,
 FLEX,FLEX,System1(단기),확정,True,True,False,False,88.04,87.86,66.46,1.022,5.88,,88.15
 FTNT,FTNT,System2(중장기),관심,False,False,False,True,189.28,197.13,123.95,0.997,10.33,,
-GM,GM,System1(단기),관심,False,False,False,True,85.19,85.97,80.33,0.999,2.83,,
+GM,GM,System1(단기),탈락,False,False,False,True,85.19,85.97,80.33,0.999,2.83,,
 HAS,HAS,System1(단기),청산,False,False,True,False,113.1,120.83,111.42,0.949,3.68,,
 ILMN,ILMN,System1(단기),관심,False,False,False,True,234.25,239.19,196.36,0.994,10.66,,
 PODD,PODD,System1(단기),관심,False,False,False,True,138.85,144.91,131.71,0.994,5.45,,
