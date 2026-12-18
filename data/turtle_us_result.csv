@@ -39,8 +39,8 @@ SBAC,SBAC,System1(단기),탈락,False,False,False,True,184.52,185.91,174.99,0.9
 STX,STX,System1(단기),관심,False,False,False,True,623.96,634.82,494.0,0.993,45.04,,
 TMO,TMO,System1(단기),확정,False,False,False,True,708.11,717.14,651.91,0.993,19.55,,718.0
 TRMB,TRMB,System1(단기),관심,False,False,False,True,56.1,57.13,51.56,0.992,1.66,,
-UDR,UDR,System1(단기),관심,False,False,False,True,37.2,37.54,35.99,0.993,0.6,,
-UDR,UDR,System2(중장기),관심,False,False,False,True,37.2,37.55,35.11,0.992,0.6,,
+UDR,UDR,System1(단기),탈락,False,False,False,True,37.2,37.54,35.99,0.993,0.6,,
+UDR,UDR,System2(중장기),탈락,False,False,False,True,37.2,37.55,35.11,0.992,0.6,,
 VST,VST,System1(단기),탈락,False,False,False,True,137.0,138.29,123.24,0.991,5.77,,
 VMRK,VMRK,System1(단기),관심,False,False,False,True,66.18,67.22,64.71,0.99,1.18,,
 VMRK,VMRK,System2(중장기),관심,False,False,False,True,66.18,67.22,62.44,0.99,1.18,,
