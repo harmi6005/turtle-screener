@@ -16,7 +16,7 @@ STZ,STZ,System1(단기),청산,False,False,True,False,136.72,149.47,135.26,0.925
 STZ,STZ,System2(중장기),청산,False,False,True,False,136.72,149.47,135.26,0.925,3.64,,
 CEG,CEG,System1(단기),확정,True,True,False,False,272.21,271.5,225.43,1.014,11.8,,272.39
 CPAY,CPAY,System2(중장기),탈락,False,False,False,True,472.45,479.53,428.2,0.995,13.37,,
-DHR,DHR,System1(단기),관심,False,False,False,True,233.62,236.88,220.2,1.0,5.86,,
+DHR,DHR,System1(단기),탈락,False,False,False,True,233.62,236.88,220.2,1.0,5.86,,
 DHR,DHR,System2(중장기),탈락,False,False,False,True,233.62,238.46,219.92,0.993,5.86,,
 DG,DG,System2(중장기),관심,False,False,False,True,141.9,144.61,126.71,0.993,4.59,,
 DPZ,DPZ,System1(단기),확정,True,True,False,False,371.05,369.81,351.07,1.011,9.12,,371.05
