@@ -11,7 +11,7 @@ CDNS,CDNS,System1(단기),확정,True,True,False,False,324.96,324.65,285.55,1.01
 CPT,CPT,System1(단기),탈락,False,False,False,True,97.45,99.11,94.86,0.993,1.73,,
 CDW,CDW,System1(단기),확정,True,True,False,False,189.16,188.86,165.0,1.013,8.35,,189.07
 CDW,CDW,System2(중장기),확정,True,True,False,False,189.16,188.86,158.28,1.013,8.35,,189.07
-CTAS,CTAS,System1(단기),관심,False,False,False,True,225.65,229.07,213.87,0.999,5.25,,
+CTAS,CTAS,System1(단기),탈락,False,False,False,True,225.65,229.07,213.87,0.999,5.25,,
 STZ,STZ,System1(단기),청산,False,False,True,False,136.72,149.47,135.26,0.925,3.64,,
 STZ,STZ,System2(중장기),청산,False,False,True,False,136.72,149.47,135.26,0.925,3.64,,
 CEG,CEG,System1(단기),확정,True,True,False,False,272.21,271.5,225.43,1.014,11.8,,272.39
@@ -26,13 +26,13 @@ FLEX,FLEX,System1(단기),확정,True,True,False,False,88.04,87.86,66.46,1.022,5
 FTNT,FTNT,System2(중장기),탈락,False,False,False,True,189.28,197.13,123.95,0.997,10.33,,
 GM,GM,System1(단기),탈락,False,False,False,True,85.19,85.97,80.33,0.999,2.83,,
 HAS,HAS,System1(단기),청산,False,False,True,False,113.1,120.83,111.42,0.949,3.68,,
-ILMN,ILMN,System1(단기),관심,False,False,False,True,234.25,239.19,196.36,0.994,10.66,,
+ILMN,ILMN,System1(단기),탈락,False,False,False,True,234.25,239.19,196.36,0.994,10.66,,
 PODD,PODD,System1(단기),탈락,False,False,False,True,138.85,144.91,131.71,0.994,5.45,,
 IQV,IQV,System1(단기),탈락,False,False,False,True,268.09,271.88,253.45,0.998,8.38,,
 JBL,JBL,System2(중장기),탈락,False,False,False,True,313.26,319.5,213.22,0.992,14.68,,
 KEYS,KEYS,System1(단기),확정,True,True,False,False,333.07,332.77,279.58,1.008,14.07,,332.86
-LH,LH,System1(단기),관심,False,False,False,True,382.1,388.81,370.0,0.994,7.25,,
-LH,LH,System2(중장기),관심,False,False,False,True,382.1,388.81,365.62,0.994,7.25,,
+LH,LH,System1(단기),탈락,False,False,False,True,382.1,388.81,370.0,0.994,7.25,,
+LH,LH,System2(중장기),탈락,False,False,False,True,382.1,388.81,365.62,0.994,7.25,,
 LEN,LEN,System1(단기),청산,False,False,True,False,63.75,88.43,64.21,0.753,3.21,,
 LEN,LEN,System2(중장기),청산,False,False,True,False,63.75,95.22,64.21,0.699,3.21,,
 LLY,LLY,System1(단기),청산,False,False,True,False,1316.34,1451.26,1315.25,0.913,34.76,,
@@ -71,7 +71,7 @@ WAT,WAT,System2(중장기),관심,False,False,False,True,486.24,492.17,437.54,0.
 WELL,WELL,System1(단기),탈락,False,False,False,True,256.18,258.29,248.22,0.999,5.25,,
 WELL,WELL,System2(중장기),탈락,False,False,False,True,256.18,258.29,238.59,0.999,5.25,,
 WDC,WDC,System1(단기),탈락,False,False,False,True,362.07,383.55,288.91,0.991,26.37,,
-ZBRA,ZBRA,System1(단기),관심,False,False,False,True,328.49,335.0,299.0,0.991,12.03,,
+ZBRA,ZBRA,System1(단기),확정,False,False,False,True,328.49,335.0,299.0,0.991,12.03,,335.78
 CCL,CCL,System2(중장기),확정,False,False,False,True,30.42,31.41,26.49,0.994,1.06,,31.43
 ECHO,ECHO,System1(단기),확정,False,False,False,True,100.84,101.43,89.81,0.996,4.23,,101.53
 EQIX,EQIX,System1(단기),확정,False,False,False,True,1057.82,1063.6,976.4,0.995,30.57,,1065.34
