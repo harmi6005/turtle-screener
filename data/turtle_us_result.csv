@@ -43,7 +43,7 @@ EQIX,EQIX,System1(단기),관심,False,False,False,True,1052.59,1069.5,976.4,0.9
 EQIX,EQIX,System2(중장기),관심,False,False,False,True,1052.59,1073.75,950.81,0.99,29.23,,
 FICO,FICO,System1(단기),청산,False,False,True,False,613.25,755.0,606.94,0.848,28.99,,
 FICO,FICO,System2(중장기),청산,False,False,True,False,613.25,828.95,606.94,0.773,28.99,,
-F,F,System1(단기),관심,False,False,False,True,12.32,12.38,11.2,0.997,0.41,,
+F,F,System1(단기),탈락,False,False,False,True,12.32,12.38,11.2,0.997,0.41,,
 FTNT,FTNT,System1(단기),관심,False,False,False,True,194.29,196.58,165.5,0.995,10.21,,
 FTNT,FTNT,System2(중장기),관심,False,False,False,True,194.29,197.13,123.95,0.993,10.21,,
 FOXA,FOXA,System1(단기),관심,False,False,False,True,71.7,72.24,67.83,0.993,2.05,,
