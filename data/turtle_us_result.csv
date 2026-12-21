@@ -96,7 +96,7 @@ DGX,DGX,System2(중장기),관심,False,False,False,True,268.68,274.88,257.56,0.
 HOOD,HOOD,System1(단기),관심,False,False,False,True,75.57,75.87,62.9,0.999,4.24,,
 SBAC,SBAC,System1(단기),관심,False,False,False,True,188.11,189.72,177.56,0.997,4.9,,
 SOLV,SOLV,System1(단기),관심,False,False,False,True,87.84,89.63,83.62,0.999,2.19,,
-SMCI,SMCI,System1(단기),관심,False,False,False,True,26.63,26.74,20.76,1.0,1.81,,
+SMCI,SMCI,System1(단기),탈락,False,False,False,True,26.63,26.74,20.76,1.0,1.81,,
 SNPS,SNPS,System1(단기),관심,False,False,False,True,480.63,485.13,391.86,0.998,19.85,,
 TEL,TEL,System1(단기),관심,False,False,False,True,217.98,221.71,198.24,0.997,7.63,,
 TXN,TXN,System1(단기),관심,False,False,False,True,294.71,300.34,258.73,0.993,15.02,,
