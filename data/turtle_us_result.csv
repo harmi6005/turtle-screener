@@ -73,7 +73,7 @@ MKC,MKC,System2(중장기),청산,False,False,True,False,45.44,51.41,46.05,0.917
 MAA,MAA,System1(단기),관심,False,False,False,True,118.19,119.15,114.52,0.993,2.07,,
 MPWR,MPWR,System1(단기),관심,False,False,False,True,1502.11,1545.93,1279.88,0.998,95.95,,
 MPWR,MPWR,System2(중장기),관심,False,False,False,True,1502.11,1545.93,1096.23,0.998,95.95,,
-MOS,MOS,System1(단기),관심,False,False,False,True,22.18,22.31,19.98,0.995,0.91,,
+MOS,MOS,System1(단기),확정,False,False,False,True,22.18,22.31,19.98,0.995,0.91,,22.33
 NFLX,NFLX,System1(단기),확정,True,True,False,False,62.91,62.71,57.95,1.009,1.98,,62.9
 NKE,NKE,System1(단기),청산,False,False,True,False,32.09,37.01,31.71,0.871,1.18,,
 NKE,NKE,System2(중장기),청산,False,False,True,False,32.09,40.64,31.71,0.794,1.18,,
