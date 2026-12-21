@@ -1,6 +1,6 @@
 ﻿code,name,system,signal,entry_signal,fresh_entry_signal,exit_signal,watch_signal,close,n_high,n_low,n_high_ratio,atr,high,entry_price
 000087,하이트진로2우B,System1(단기),관심,False,False,False,True,12180.0,12360.0,11930.0,0.993,178.0,,
-000240,한국앤컴퍼니,System1(단기),관심,False,False,False,True,22650.0,22700.0,19730.0,0.998,1024.0,,
+000240,한국앤컴퍼니,System1(단기),탈락,False,False,False,True,22650.0,22700.0,19730.0,0.998,1024.0,,
 000270,기아,System1(단기),확정,True,True,False,False,103300.0,102800.0,93600.0,1.016,3997.5,,103300.0
 000545,흥국화재우,System1(단기),관심,False,False,False,True,6090.0,6120.0,5620.0,0.995,136.5,,
 000545,흥국화재우,System2(중장기),관심,False,False,False,True,6090.0,6120.0,5250.0,0.995,136.5,,
@@ -29,8 +29,8 @@
 003465,유화증권우,System1(단기),관심,False,False,False,True,2970.0,3005.0,2885.0,0.992,49.5,,
 003495,대한항공우,System1(단기),청산,False,False,True,False,23550.0,28800.0,23525.0,0.837,1266.25,,
 003490,대한항공,System1(단기),청산,False,False,True,False,29650.0,33900.0,29300.0,0.888,1305.0,,
-003610,방림,System1(단기),관심,False,False,False,True,6040.0,6120.0,5520.0,0.995,118.5,,
-003610,방림,System2(중장기),관심,False,False,False,True,6040.0,6120.0,5390.0,0.995,118.5,,
+003610,방림,System1(단기),탈락,False,False,False,True,6040.0,6120.0,5520.0,0.995,118.5,,
+003610,방림,System2(중장기),탈락,False,False,False,True,6040.0,6120.0,5390.0,0.995,118.5,,
 003720,삼영,System1(단기),청산,False,False,True,False,3420.0,3845.0,3410.0,0.941,192.5,,
 004140,동방,System1(단기),청산,False,False,True,False,1485.0,1609.0,1473.0,0.938,57.6,,
 004365,세방우,System1(단기),관심,False,False,False,True,8330.0,8550.0,7700.0,0.993,260.0,,
@@ -109,8 +109,8 @@
 109070,주성코퍼레이션,System2(중장기),청산,False,False,True,False,4080.0,7750.0,4075.0,0.537,336.75,,
 108675,LX하우시스우,System1(단기),청산,False,False,True,False,14490.0,16500.0,14550.0,0.915,601.0,,
 120115,코오롱인더우,System1(단기),관심,False,False,False,True,22300.0,22600.0,20650.0,0.993,737.5,,
-134790,시디즈,System1(단기),관심,False,False,False,True,19980.0,20200.0,17000.0,0.998,662.0,,
-134790,시디즈,System2(중장기),관심,False,False,False,True,19980.0,20200.0,15800.0,0.998,662.0,,
+134790,시디즈,System1(단기),확정,False,False,False,True,19980.0,20200.0,17000.0,0.998,662.0,,20200.0
+134790,시디즈,System2(중장기),확정,False,False,False,True,19980.0,20200.0,15800.0,0.998,662.0,,20200.0
 161390,한국타이어앤테크놀로지,System1(단기),관심,False,False,False,True,64000.0,65400.0,56200.0,0.991,2650.0,,
 18064K,한진칼우,System1(단기),청산,False,False,True,False,64200.0,133000.0,63000.0,0.49,12270.0,,
 18064K,한진칼우,System2(중장기),청산,False,False,True,False,64200.0,154000.0,63000.0,0.423,12270.0,,
