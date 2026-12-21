@@ -60,7 +60,7 @@ STX,STX,System1(단기),탈락,False,False,False,True,606.95,634.82,494.0,0.994,
 TXN,TXN,System1(단기),관심,False,False,False,True,298.65,301.0,258.73,0.995,15.77,,
 TMO,TMO,System2(중장기),탈락,False,False,False,True,710.6,727.05,651.91,0.993,20.16,,
 TRMB,TRMB,System1(단기),관심,False,False,False,True,56.54,57.13,51.56,1.0,1.68,,
-VLO,VLO,System1(단기),관심,False,False,False,True,354.33,361.61,322.64,0.994,11.74,,
+VLO,VLO,System1(단기),확정,False,False,False,True,354.33,361.61,322.64,0.994,11.74,,362.16
 VTR,VTR,System1(단기),탈락,False,False,False,True,90.43,92.17,85.63,0.991,1.9,,
 VTR,VTR,System2(중장기),탈락,False,False,False,True,90.43,92.17,85.63,0.991,1.9,,
 VST,VST,System1(단기),확정,True,True,False,False,138.7,138.29,123.24,1.007,5.89,,138.67
