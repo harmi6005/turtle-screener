@@ -105,8 +105,8 @@ TRMB,TRMB,System1(단기),관심,False,False,False,True,56.11,57.13,51.56,0.998,
 VLO,VLO,System1(단기),탈락,True,True,False,False,361.61,361.61,322.64,1.003,11.71,,
 WAT,WAT,System1(단기),관심,False,False,False,True,487.61,492.17,453.45,0.997,13.05,,
 WAT,WAT,System2(중장기),관심,False,False,False,True,487.61,492.17,437.54,0.997,13.05,,
-WELL,WELL,System1(단기),관심,False,False,False,True,256.59,258.29,248.22,0.996,5.17,,
-WELL,WELL,System2(중장기),관심,False,False,False,True,256.59,258.29,238.59,0.996,5.17,,
+WELL,WELL,System1(단기),확정,False,False,False,True,256.59,258.29,248.22,0.996,5.17,,258.38
+WELL,WELL,System2(중장기),확정,False,False,False,True,256.59,258.29,238.59,0.996,5.17,,258.38
 WY,WY,System1(단기),청산,False,False,True,False,18.74,20.88,18.8,0.912,0.55,,
 WY,WY,System2(중장기),청산,False,False,True,False,18.74,22.03,18.8,0.864,0.55,,
 WMB,WMB,System1(단기),탈락,False,False,False,True,73.76,74.3,67.42,0.993,1.97,,
