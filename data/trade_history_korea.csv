@@ -103,3 +103,4 @@ code,system,direction,last_result,skip_active,skip_price
 068930,System1(단기),long,loss,False,
 291810,System2(중장기),long,loss,False,
 000140,System1(단기),long,loss,False,
+003240,System1(단기),long,win,True,941000.0
