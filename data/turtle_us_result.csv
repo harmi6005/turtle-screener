@@ -112,7 +112,7 @@ WY,WY,System2(중장기),청산,False,False,True,False,18.74,22.03,18.8,0.864,0.
 WMB,WMB,System1(단기),탈락,False,False,False,True,73.76,74.3,67.42,0.993,1.97,,
 AVGO,AVGO,System1(단기),확정,True,True,False,False,390.29,389.64,300.75,1.01,19.5,,390.59
 AVGO,AVGO,System2(중장기),확정,True,True,False,False,390.29,389.64,278.0,1.01,19.5,,390.59
-CDNS,CDNS,System1(단기),확정,True,True,False,False,324.96,324.65,285.55,1.015,14.23,,324.99
+CDNS,CDNS,System1(단기),확정이탈,True,True,False,False,324.96,324.65,285.55,1.015,14.23,,324.99
 CDW,CDW,System1(단기),확정,True,True,False,False,189.16,188.86,165.0,1.013,8.35,,189.07
 CDW,CDW,System2(중장기),확정,True,True,False,False,189.16,188.86,158.28,1.013,8.35,,189.07
 CEG,CEG,System1(단기),확정,True,True,False,False,272.21,271.5,225.43,1.014,11.8,,272.39
