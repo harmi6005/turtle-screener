@@ -77,7 +77,7 @@ AXON,AXON,System1(단기),확정,False,False,False,True,407.3,411.04,337.36,0.99
 PLTR,PLTR,System1(단기),확정,False,False,False,True,191.93,192.22,173.11,0.999,9.03,,192.33
 RDDT,RDDT,System1(단기),확정,True,True,False,False,101.99,101.73,88.45,1.008,4.97,,102.06
 AWK,AWK,System2(중장기),확정,False,False,False,True,159.07,160.02,145.63,0.996,3.0,,160.07
-INCY,INCY,System1(단기),확정,True,True,False,False,124.49,124.13,114.49,1.01,3.78,,124.39
+INCY,INCY,System1(단기),확정이탈,True,True,False,False,124.49,124.13,114.49,1.01,3.78,,124.39
 NWS,NWS,System1(단기),확정,True,True,False,False,30.4,30.32,28.12,1.009,0.75,,30.66
 NDAQ,NDAQ,System2(중장기),확정,False,False,False,True,113.55,113.67,102.32,0.999,2.35,,113.98
 REGN,REGN,System1(단기),확정,True,True,False,False,1040.6,1037.96,916.33,1.004,27.28,,1039.68
