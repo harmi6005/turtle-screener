@@ -39,8 +39,8 @@ PTC,PTC,System2(중장기),관심,False,False,False,True,196.89,197.15,195.16,0.
 ROL,ROL,System1(단기),관심,False,False,False,True,37.91,38.73,35.35,0.991,1.02,,
 TRGP,TRGP,System1(단기),관심,False,False,False,True,314.04,316.71,288.1,0.998,9.13,,
 TRGP,TRGP,System2(중장기),관심,False,False,False,True,314.04,316.71,272.98,0.998,9.13,,
-TKO,TKO,System1(단기),관심,False,False,False,True,222.42,223.75,198.91,0.998,6.48,,
-TKO,TKO,System2(중장기),관심,False,False,False,True,222.42,223.75,179.72,0.998,6.48,,
+TKO,TKO,System1(단기),확정,False,False,False,True,222.42,223.75,198.91,0.998,6.48,,223.82
+TKO,TKO,System2(중장기),확정,False,False,False,True,222.42,223.75,179.72,0.998,6.48,,223.82
 TRMB,TRMB,System1(단기),관심,False,False,False,True,56.45,57.13,51.56,0.993,1.5,,
 UDR,UDR,System1(단기),관심,False,False,False,True,37.38,37.73,35.99,0.994,0.6,,
 UDR,UDR,System2(중장기),관심,False,False,False,True,37.38,37.73,35.11,0.994,0.6,,
