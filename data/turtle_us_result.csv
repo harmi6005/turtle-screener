@@ -26,7 +26,7 @@ CLX,CLX,System1(단기),청산,False,False,True,False,105.57,115.67,107.31,0.956
 COHR,COHR,System1(단기),탈락,False,False,False,True,284.02,295.19,218.67,0.993,22.95,,
 STZ,STZ,System1(단기),청산,False,False,True,False,133.48,149.47,134.74,0.911,3.66,,
 STZ,STZ,System2(중장기),청산,False,False,True,False,133.48,149.47,134.74,0.911,3.66,,
-CCI,CCI,System1(단기),관심,False,False,False,True,90.08,90.78,83.23,0.994,2.19,,
+CCI,CCI,System1(단기),탈락,False,False,False,True,90.08,90.78,83.23,0.994,2.19,,
 DHR,DHR,System1(단기),확정,True,True,False,False,237.69,236.88,220.2,1.011,5.76,,237.65
 DRI,DRI,System1(단기),탈락,False,False,False,True,242.52,250.53,222.49,0.994,6.47,,
 DRI,DRI,System2(중장기),탈락,False,False,False,True,242.52,250.53,222.49,0.994,6.47,,
