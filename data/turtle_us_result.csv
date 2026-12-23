@@ -6,8 +6,8 @@ BRK-B,BRK-B,System1(단기),탈락,False,False,False,True,584.17,587.87,549.59,0
 CDNS,CDNS,System1(단기),청산,False,False,True,False,277.71,329.64,290.14,0.956,14.08,,
 CDNS,CDNS,System2(중장기),청산,False,False,True,False,277.71,361.91,278.09,0.87,14.08,,
 CPT,CPT,System1(단기),확정,False,False,False,True,98.95,99.11,94.86,0.999,1.69,,99.14
-CVNA,CVNA,System1(단기),관심,False,False,False,True,81.02,81.76,73.61,0.994,3.06,,
-CVNA,CVNA,System2(중장기),관심,False,False,False,True,81.02,81.76,62.81,0.994,3.06,,
+CVNA,CVNA,System1(단기),탈락,False,False,False,True,81.02,81.76,73.61,0.994,3.06,,
+CVNA,CVNA,System2(중장기),탈락,False,False,False,True,81.02,81.76,62.81,0.994,3.06,,
 CNC,CNC,System1(단기),탈락,False,False,False,True,63.8,66.77,56.65,0.994,2.65,,
 CTAS,CTAS,System1(단기),탈락,False,False,False,True,224.3,229.07,213.87,0.991,5.03,,
 CSCO,CSCO,System1(단기),탈락,False,False,False,True,130.62,132.36,111.7,0.993,4.74,,
