@@ -1,7 +1,7 @@
 code,name,system,signal,entry_signal,fresh_entry_signal,exit_signal,watch_signal,close,n_high,n_low,n_high_ratio,atr,high,entry_price
 AMZN,AMZN,System2(중장기),관심,False,False,False,True,272.83,275.34,235.96,0.992,7.57,,
 AMT,AMT,System1(단기),탈락,True,True,False,False,200.66,199.89,185.21,1.01,3.83,,
-AMT,AMT,System2(중장기),관심,False,False,False,True,200.66,202.5,178.21,0.997,3.83,,
+AMT,AMT,System2(중장기),탈락,False,False,False,True,200.66,202.5,178.21,0.997,3.83,,
 BRK-B,BRK-B,System1(단기),탈락,False,False,False,True,584.17,587.87,549.59,0.995,8.34,,
 CDNS,CDNS,System1(단기),청산,False,False,True,False,277.71,329.64,290.14,0.956,14.08,,
 CDNS,CDNS,System2(중장기),청산,False,False,True,False,277.71,361.91,278.09,0.87,14.08,,
