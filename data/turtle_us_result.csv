@@ -64,8 +64,8 @@ VZ,VZ,System2(중장기),확정,True,True,False,False,50.41,50.36,45.66,1.004,1.
 V,V,System1(단기),탈락,False,False,False,True,438.72,441.49,412.56,0.995,8.01,,
 V,V,System2(중장기),탈락,False,False,False,True,438.72,441.49,404.01,0.995,8.01,,
 VST,VST,System1(단기),확정,False,False,False,True,148.22,150.01,125.33,0.994,5.63,,150.3
-VMRK,VMRK,System1(단기),관심,False,False,False,True,66.71,67.22,64.71,0.993,1.15,,
-VMRK,VMRK,System2(중장기),관심,False,False,False,True,66.71,67.22,62.64,0.993,1.15,,
+VMRK,VMRK,System1(단기),확정,False,False,False,True,66.71,67.22,64.71,0.993,1.15,,67.25
+VMRK,VMRK,System2(중장기),확정,False,False,False,True,66.71,67.22,62.64,0.993,1.15,,67.25
 DIS,DIS,System1(단기),확정,False,False,False,True,132.15,133.35,123.59,0.993,2.71,,133.64
 DIS,DIS,System2(중장기),확정,False,False,False,True,132.15,133.35,116.55,0.993,2.71,,133.64
 WAT,WAT,System1(단기),탈락,False,False,False,True,481.6,492.17,453.45,0.994,12.58,,
