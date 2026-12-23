@@ -25,8 +25,8 @@ F,F,System1(단기),확정,True,True,False,False,12.57,12.56,11.2,1.013,0.41,,12
 GD,GD,System1(단기),관심,False,False,False,True,378.87,382.46,352.21,0.994,6.91,,
 GDDY,GDDY,System1(단기),관심,False,False,False,True,105.01,106.85,98.32,0.999,4.39,,
 HCA,HCA,System2(중장기),관심,False,False,False,True,514.41,520.63,448.1,0.99,14.43,,
-HWM,HWM,System1(단기),관심,False,False,False,True,246.35,246.81,221.69,0.999,6.94,,
-HWM,HWM,System2(중장기),관심,False,False,False,True,246.35,246.81,203.0,0.999,6.94,,
+HWM,HWM,System1(단기),확정,False,False,False,True,246.35,246.81,221.69,0.999,6.94,,247.02
+HWM,HWM,System2(중장기),확정,False,False,False,True,246.35,246.81,203.0,0.999,6.94,,247.02
 IDXX,IDXX,System1(단기),관심,False,False,False,True,721.93,734.13,684.0,0.993,16.88,,
 IDXX,IDXX,System2(중장기),관심,False,False,False,True,721.93,734.13,680.56,0.993,16.88,,
 INCY,INCY,System1(단기),청산,False,False,True,False,114.06,125.41,114.98,0.925,3.86,,
