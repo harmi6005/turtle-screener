@@ -31,7 +31,7 @@ IDXX,IDXX,System1(단기),관심,False,False,False,True,721.93,734.13,684.0,0.99
 IDXX,IDXX,System2(중장기),관심,False,False,False,True,721.93,734.13,680.56,0.993,16.88,,
 INCY,INCY,System1(단기),청산,False,False,True,False,114.06,125.41,114.98,0.925,3.86,,
 INCY,INCY,System2(중장기),청산,False,False,True,False,114.06,125.41,114.49,0.925,3.86,,
-ISRG,ISRG,System1(단기),관심,False,False,False,True,432.57,436.08,394.47,0.996,13.06,,
+ISRG,ISRG,System1(단기),탈락,False,False,False,True,432.57,436.08,394.47,0.996,13.06,,
 IQV,IQV,System1(단기),관심,False,False,False,True,271.28,273.56,253.45,1.0,7.9,,
 IRM,IRM,System1(단기),확정,True,True,False,False,113.96,113.45,100.67,1.008,3.05,,114.0
 KMI,KMI,System1(단기),관심,False,False,False,True,33.6,33.8,30.65,0.995,0.74,,
