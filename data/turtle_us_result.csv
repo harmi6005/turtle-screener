@@ -80,7 +80,7 @@ MSI,MSI,System2(중장기),관심,False,False,False,True,566.96,573.13,521.74,0.
 NWS,NWS,System1(단기),관심,False,False,False,True,30.38,30.66,28.63,0.992,0.61,,
 NRG,NRG,System1(단기),탈락,False,False,False,True,109.85,109.92,96.29,1.0,3.88,,
 NRG,NRG,System2(중장기),탈락,False,False,False,True,109.85,109.92,86.75,1.0,3.88,,
-NUE,NUE,System1(단기),관심,False,False,False,True,274.32,275.53,238.51,0.998,8.33,,
+NUE,NUE,System1(단기),확정,False,False,False,True,274.32,275.53,238.51,0.998,8.33,,275.57
 OKE,OKE,System1(단기),확정,True,True,False,False,94.58,94.54,85.23,1.005,2.29,,94.63
 PLTR,PLTR,System1(단기),관심,False,False,False,True,208.03,210.97,173.11,0.993,7.73,,
 PCG,PCG,System1(단기),탈락,False,False,False,True,14.95,14.98,13.58,0.999,0.35,,
