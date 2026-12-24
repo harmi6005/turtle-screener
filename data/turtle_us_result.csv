@@ -70,8 +70,8 @@ SKYD,SKYD,System1(단기),탈락,False,False,False,True,8.48,8.82,6.33,0.993,0.3
 SOLV,SOLV,System1(단기),확정,False,False,False,True,88.77,89.63,83.62,0.998,2.18,,89.68
 TRGP,TRGP,System1(단기),탈락,False,False,False,True,311.17,316.71,288.1,0.99,9.01,,
 TRGP,TRGP,System2(중장기),탈락,False,False,False,True,311.17,316.71,272.98,0.99,9.01,,
-TMO,TMO,System1(단기),관심,False,False,False,True,719.78,726.15,651.91,0.997,19.33,,
-TMO,TMO,System2(중장기),관심,False,False,False,True,719.78,727.05,651.91,0.995,19.33,,
+TMO,TMO,System1(단기),탈락,False,False,False,True,719.78,726.15,651.91,0.997,19.33,,
+TMO,TMO,System2(중장기),탈락,False,False,False,True,719.78,727.05,651.91,0.995,19.33,,
 TKO,TKO,System1(단기),확정,True,True,False,False,223.87,223.75,198.91,1.014,6.67,,227.07
 TKO,TKO,System2(중장기),확정,True,True,False,False,223.87,223.75,179.72,1.014,6.67,,227.07
 TDG,TDG,System1(단기),탈락,False,False,False,True,1292.21,1304.02,1177.73,0.991,30.16,,
