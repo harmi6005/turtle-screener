@@ -30,7 +30,7 @@ CME,CME,System2(중장기),관심,False,False,False,True,321.7,323.17,304.27,0.9
 CEG,CEG,System1(단기),관심,False,False,False,True,280.4,283.53,225.43,0.998,10.06,,
 CPRT,CPRT,System1(단기),관심,False,False,False,True,33.97,34.22,30.26,0.994,1.08,,
 CPRT,CPRT,System2(중장기),관심,False,False,False,True,33.97,34.22,27.68,0.994,1.08,,
-CCI,CCI,System1(단기),관심,False,False,False,True,91.11,91.37,84.11,0.997,1.97,,
+CCI,CCI,System1(단기),확정,False,False,False,True,91.11,91.37,84.11,0.997,1.97,,91.42
 DHR,DHR,System1(단기),관심,False,False,False,True,238.98,240.01,219.83,0.996,5.19,,
 DHR,DHR,System2(중장기),관심,False,False,False,True,238.98,240.01,219.83,0.996,5.19,,
 DLR,DLR,System1(단기),관심,False,False,False,True,174.61,175.38,159.63,0.997,4.4,,
@@ -83,8 +83,8 @@ NRG,NRG,System2(중장기),탈락,False,False,False,True,109.85,109.92,86.75,1.0
 NUE,NUE,System1(단기),관심,False,False,False,True,274.32,275.53,238.51,0.998,8.33,,
 OKE,OKE,System1(단기),확정,True,True,False,False,94.58,94.54,85.23,1.005,2.29,,94.63
 PLTR,PLTR,System1(단기),관심,False,False,False,True,208.03,210.97,173.11,0.993,7.73,,
-PCG,PCG,System1(단기),관심,False,False,False,True,14.95,14.98,13.58,0.999,0.35,,
-PCG,PCG,System2(중장기),관심,False,False,False,True,14.95,14.98,13.58,0.999,0.35,,
+PCG,PCG,System1(단기),탈락,False,False,False,True,14.95,14.98,13.58,0.999,0.35,,
+PCG,PCG,System2(중장기),탈락,False,False,False,True,14.95,14.98,13.58,0.999,0.35,,
 PTC,PTC,System1(단기),관심,False,False,False,True,197.0,197.15,195.6,0.999,0.68,,
 PTC,PTC,System2(중장기),관심,False,False,False,True,197.0,197.15,195.5,0.999,0.68,,
 DGX,DGX,System1(단기),관심,False,False,False,True,271.87,274.88,260.46,0.991,4.98,,
