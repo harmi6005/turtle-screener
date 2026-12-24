@@ -61,7 +61,7 @@ PANW,PANW,System1(단기),탈락,False,False,False,True,496.6,503.5,420.49,0.995
 PANW,PANW,System2(중장기),탈락,False,False,False,True,496.6,503.5,337.23,0.995,26.06,,
 PCG,PCG,System1(단기),관심,False,False,False,True,14.79,14.98,13.58,0.99,0.36,,
 PCG,PCG,System2(중장기),관심,False,False,False,True,14.79,14.98,13.58,0.99,0.36,,
-PSX,PSX,System1(단기),관심,False,False,False,True,251.76,255.91,226.9,0.991,7.02,,
+PSX,PSX,System1(단기),확정,False,False,False,True,251.76,255.91,226.9,0.991,7.02,,256.2
 PTC,PTC,System1(단기),관심,False,False,False,True,196.43,197.15,195.6,0.998,0.73,,
 PTC,PTC,System2(중장기),관심,False,False,False,True,196.43,197.15,195.16,0.998,0.73,,
 ROL,ROL,System1(단기),관심,False,False,False,True,38.3,38.73,35.35,0.991,1.02,,
@@ -76,7 +76,7 @@ TKO,TKO,System1(단기),진입,True,True,False,False,223.87,223.75,198.91,1.014,
 TKO,TKO,System2(중장기),진입,True,True,False,False,223.87,223.75,179.72,1.014,6.67,,
 TDG,TDG,System1(단기),탈락,False,False,False,True,1292.21,1304.02,1177.73,0.991,30.16,,
 TDG,TDG,System2(중장기),탈락,False,False,False,True,1292.21,1304.02,1106.5,0.991,30.16,,
-TRMB,TRMB,System1(단기),관심,False,False,False,True,56.42,57.13,51.56,0.998,1.52,,
+TRMB,TRMB,System1(단기),확정,False,False,False,True,56.42,57.13,51.56,0.998,1.52,,57.13
 VTR,VTR,System1(단기),탈락,False,False,False,True,91.75,92.17,85.63,0.996,1.9,,
 VTR,VTR,System2(중장기),탈락,False,False,False,True,91.75,92.17,85.63,0.996,1.9,,
 VRSK,VRSK,System1(단기),관심,False,False,False,True,212.48,215.35,199.24,0.99,6.09,,
