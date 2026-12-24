@@ -29,7 +29,7 @@ EIX,EIX,System2(중장기),탈락,False,False,False,True,64.36,65.29,60.6,0.991,
 EQIX,EQIX,System1(단기),확정,False,False,False,True,1061.93,1069.5,976.4,0.998,26.83,,1071.07
 EQIX,EQIX,System2(중장기),탈락,False,False,False,True,1061.93,1073.75,950.81,0.994,26.83,,
 FSLR,FSLR,System1(단기),탈락,False,False,False,True,150.71,156.72,134.55,0.992,6.69,,
-F,F,System1(단기),진입,True,True,False,False,12.59,12.56,11.2,1.013,0.41,,
+F,F,System1(단기),확정,True,True,False,False,12.59,12.56,11.2,1.013,0.41,,12.74
 GD,GD,System1(단기),관심,False,False,False,True,379.17,382.46,352.21,0.995,6.92,,
 GM,GM,System1(단기),탈락,False,False,False,True,90.61,92.0,80.33,0.99,2.93,,
 GDDY,GDDY,System1(단기),탈락,False,False,False,True,102.85,106.85,98.32,0.999,4.39,,
@@ -82,7 +82,7 @@ VTR,VTR,System2(중장기),탈락,False,False,False,True,91.75,92.17,85.63,0.996
 VRSK,VRSK,System1(단기),관심,False,False,False,True,212.48,215.35,199.24,0.99,6.09,,
 WSM,WSM,System1(단기),청산,False,False,True,False,177.42,218.91,175.15,0.82,6.84,,
 WSM,WSM,System2(중장기),청산,False,False,True,False,177.42,274.45,175.15,0.654,6.84,,
-WMB,WMB,System1(단기),관심,False,False,False,True,73.83,74.3,67.42,0.998,1.91,,
+WMB,WMB,System1(단기),확정,False,False,False,True,73.83,74.3,67.42,0.998,1.91,,74.55
 WYNN,WYNN,System1(단기),청산,False,False,True,False,78.89,89.63,79.0,0.893,2.64,,
 WYNN,WYNN,System2(중장기),청산,False,False,True,False,78.89,89.63,79.0,0.893,2.64,,
 AMZN,AMZN,System1(단기),확정,True,True,False,False,270.2,270.2,245.56,1.011,7.58,,270.45
