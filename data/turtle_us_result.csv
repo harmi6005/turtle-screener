@@ -52,8 +52,8 @@ GNRC,GNRC,System2(중장기),탈락,True,True,False,False,239.95,238.92,188.36,1
 GD,GD,System1(단기),관심,False,False,False,True,379.78,382.46,352.21,0.995,6.17,,
 HCA,HCA,System1(단기),확정,True,True,False,False,516.14,515.5,460.25,1.003,13.81,,515.9
 HCA,HCA,System2(중장기),관심,False,False,False,True,516.14,520.63,448.1,0.993,13.81,,
-DOC,DOC,System1(단기),관심,False,False,False,True,20.78,20.92,19.43,0.997,0.42,,
-DOC,DOC,System2(중장기),관심,False,False,False,True,20.78,20.92,19.43,0.997,0.42,,
+DOC,DOC,System1(단기),확정,False,False,False,True,20.78,20.92,19.43,0.997,0.42,,20.95
+DOC,DOC,System2(중장기),확정,False,False,False,True,20.78,20.92,19.43,0.997,0.42,,20.95
 HONA,HONA,System1(단기),관심,False,False,False,True,174.9,175.42,158.31,1.0,6.38,,
 HONA,HONA,System2(중장기),관심,False,False,False,True,174.9,177.04,149.97,0.991,6.38,,
 HWM,HWM,System1(단기),확정,True,True,False,False,249.4,248.17,221.69,1.007,6.33,,249.36
