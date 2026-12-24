@@ -59,7 +59,7 @@ HONA,HONA,System2(중장기),관심,False,False,False,True,174.9,177.04,149.97,0
 HWM,HWM,System1(단기),확정,True,True,False,False,249.4,248.17,221.69,1.007,6.33,,249.36
 HWM,HWM,System2(중장기),확정,True,True,False,False,249.4,248.17,203.0,1.007,6.33,,249.36
 HUM,HUM,System1(단기),관심,False,False,False,True,437.19,443.07,400.0,0.993,15.5,,
-HII,HII,System1(단기),관심,False,False,False,True,320.49,322.09,289.07,0.997,7.54,,
+HII,HII,System1(단기),확정,False,False,False,True,320.49,322.09,289.07,0.997,7.54,,322.78
 IDXX,IDXX,System1(단기),관심,False,False,False,True,731.43,734.13,684.0,0.996,15.05,,
 IDXX,IDXX,System2(중장기),관심,False,False,False,True,731.43,734.13,684.0,0.996,15.05,,
 IBKR,IBKR,System1(단기),관심,False,False,False,True,82.7,83.74,75.03,0.991,2.68,,
