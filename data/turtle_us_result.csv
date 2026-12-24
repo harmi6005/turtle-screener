@@ -42,7 +42,7 @@ INCY,INCY,System1(단기),청산,False,False,True,False,114.28,125.41,114.98,0.9
 INCY,INCY,System2(중장기),청산,False,False,True,False,114.28,125.41,114.49,0.925,3.89,,
 INVH,INVH,System1(단기),관심,False,False,False,True,27.75,28.06,26.81,0.99,0.48,,
 INVH,INVH,System2(중장기),관심,False,False,False,True,27.75,28.06,26.0,0.99,0.48,,
-IQV,IQV,System1(단기),관심,False,False,False,True,272.32,273.56,253.45,1.0,7.9,,
+IQV,IQV,System1(단기),탈락,False,False,False,True,272.32,273.56,253.45,1.0,7.9,,
 KMI,KMI,System1(단기),관심,False,False,False,True,33.58,33.8,30.65,0.997,0.75,,
 LHX,LHX,System1(단기),탈락,True,True,False,False,274.41,273.42,253.83,1.013,5.56,,
 LYV,LYV,System1(단기),관심,False,False,False,True,195.89,197.56,187.0,0.998,4.39,,
@@ -67,7 +67,7 @@ PTC,PTC,System2(중장기),관심,False,False,False,True,196.43,197.15,195.16,0.
 ROL,ROL,System1(단기),관심,False,False,False,True,38.3,38.73,35.35,0.991,1.02,,
 SN,SN,System1(단기),청산,False,False,True,False,244.66,269.33,236.79,0.909,9.71,,
 SKYD,SKYD,System1(단기),탈락,False,False,False,True,8.48,8.82,6.33,0.993,0.39,,
-SOLV,SOLV,System1(단기),관심,False,False,False,True,88.77,89.63,83.62,0.998,2.18,,
+SOLV,SOLV,System1(단기),확정,False,False,False,True,88.77,89.63,83.62,0.998,2.18,,89.68
 TRGP,TRGP,System1(단기),탈락,False,False,False,True,311.17,316.71,288.1,0.99,9.01,,
 TRGP,TRGP,System2(중장기),탈락,False,False,False,True,311.17,316.71,272.98,0.99,9.01,,
 TMO,TMO,System1(단기),관심,False,False,False,True,719.78,726.15,651.91,0.997,19.33,,
