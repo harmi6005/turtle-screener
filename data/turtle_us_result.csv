@@ -5,7 +5,7 @@ AMT,AMT,System2(중장기),확정,True,True,False,False,203.0,202.5,180.01,1.003
 ADI,ADI,System1(단기),관심,False,False,False,True,362.14,369.48,322.88,0.993,14.39,,
 T,T,System1(단기),탈락,True,True,False,False,24.4,24.28,21.99,1.007,0.57,,
 T,T,System2(중장기),관심,False,False,False,True,24.4,24.69,21.76,0.991,0.57,,
-BRK-B,BRK-B,System1(단기),관심,False,False,False,True,586.38,588.49,549.59,1.0,7.87,,
+BRK-B,BRK-B,System1(단기),확정,False,False,False,True,586.38,588.49,549.59,1.0,7.87,,588.5
 BSX,BSX,System2(중장기),확정,True,True,False,False,47.01,46.97,42.56,1.003,1.27,,47.0
 AVGO,AVGO,System1(단기),관심,False,False,False,True,398.8,403.0,321.44,0.993,17.05,,
 AVGO,AVGO,System2(중장기),관심,False,False,False,True,398.8,403.0,277.49,0.993,17.05,,
