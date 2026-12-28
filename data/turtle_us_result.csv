@@ -109,7 +109,7 @@ VTR,VTR,System2(중장기),확정,True,True,False,False,92.36,92.17,85.63,1.003,
 VRSN,VRSN,System1(단기),관심,False,False,False,True,342.26,343.88,320.0,0.997,8.1,,
 VRSN,VRSN,System2(중장기),관심,False,False,False,True,342.26,343.88,312.47,0.997,8.1,,
 VRSK,VRSK,System1(단기),확정,False,False,False,True,214.41,215.35,203.06,0.996,5.73,,215.54
-VRSK,VRSK,System2(중장기),관심,False,False,False,True,214.41,215.91,196.02,0.993,5.73,,
+VRSK,VRSK,System2(중장기),탈락,False,False,False,True,214.41,215.91,196.02,0.993,5.73,,
 VZ,VZ,System1(단기),확정,True,True,False,False,51.26,51.05,47.22,1.007,0.99,,51.25
 VZ,VZ,System2(중장기),확정,True,True,False,False,51.26,51.05,46.33,1.007,0.99,,51.25
 WST,WST,System1(단기),탈락,False,False,False,True,382.05,386.37,355.95,0.992,10.8,,
