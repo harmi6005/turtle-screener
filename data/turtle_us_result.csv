@@ -20,8 +20,8 @@ CASY,CASY,System2(중장기),탈락,False,False,False,True,781.1,797.55,672.88,0
 CBRE,CBRE,System1(단기),탈락,False,False,False,True,140.18,141.34,128.74,0.992,3.41,,
 CDW,CDW,System1(단기),탈락,False,False,False,True,189.06,191.35,165.0,0.991,6.85,,
 CDW,CDW,System2(중장기),탈락,False,False,False,True,189.06,191.35,158.28,0.991,6.85,,
-COR,COR,System1(단기),관심,False,False,False,True,363.23,365.51,344.62,0.997,7.62,,
-COR,COR,System2(중장기),관심,False,False,False,True,363.23,365.51,342.46,0.997,7.62,,
+COR,COR,System1(단기),확정,False,False,False,True,363.23,365.51,344.62,0.997,7.62,,365.71
+COR,COR,System2(중장기),확정,False,False,False,True,363.23,365.51,342.46,0.997,7.62,,365.71
 CTAS,CTAS,System1(단기),확정,False,False,False,True,227.49,229.07,213.87,0.995,4.8,,229.1
 CSCO,CSCO,System1(단기),확정,True,True,False,False,132.8,132.4,114.66,1.012,4.63,,132.88
 CSCO,CSCO,System2(중장기),확정,True,True,False,False,132.8,132.4,91.03,1.012,4.63,,132.88
@@ -100,7 +100,7 @@ SKYD,SKYD,System1(단기),탈락,False,False,False,True,8.76,8.82,6.5,0.998,0.38
 SOLV,SOLV,System1(단기),탈락,True,True,False,False,90.05,89.63,83.62,1.009,2.0,,
 TMUS,TMUS,System1(단기),관심,False,False,False,True,172.51,174.36,152.37,0.993,4.65,,
 TMUS,TMUS,System2(중장기),관심,False,False,False,True,172.51,174.36,152.37,0.993,4.65,,
-TEL,TEL,System1(단기),관심,False,False,False,True,220.09,221.71,198.24,0.993,6.47,,
+TEL,TEL,System1(단기),탈락,False,False,False,True,220.09,221.71,198.24,0.993,6.47,,
 TXN,TXN,System1(단기),탈락,False,False,False,True,295.19,300.34,258.73,0.993,11.74,,
 TDG,TDG,System1(단기),관심,False,False,False,True,1298.79,1304.02,1220.19,0.997,27.45,,
 TDG,TDG,System2(중장기),관심,False,False,False,True,1298.79,1304.02,1106.5,0.997,27.45,,
