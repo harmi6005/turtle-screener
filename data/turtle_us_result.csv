@@ -71,8 +71,8 @@ LHX,LHX,System1(단기),탈락,False,False,False,True,273.51,276.99,253.83,0.992
 LMT,LMT,System1(단기),탈락,False,False,False,True,622.96,628.76,570.26,0.992,12.74,,
 MLM,MLM,System1(단기),탈락,False,False,False,True,567.75,569.98,532.15,0.997,14.15,,
 MLM,MLM,System2(중장기),탈락,False,False,False,True,567.75,570.75,516.11,0.996,14.15,,
-MCD,MCD,System1(단기),관심,False,False,False,True,285.98,288.88,274.8,0.993,4.5,,
-MCD,MCD,System2(중장기),관심,False,False,False,True,285.98,288.88,270.82,0.993,4.5,,
+MCD,MCD,System1(단기),확정,False,False,False,True,285.98,288.88,274.8,0.993,4.5,,289.26
+MCD,MCD,System2(중장기),확정,False,False,False,True,285.98,288.88,270.82,0.993,4.5,,289.26
 MCK,MCK,System1(단기),확정,False,False,False,True,1091.32,1095.08,1013.14,0.998,20.52,,1095.58
 META,META,System1(단기),확정,True,True,False,False,737.29,737.0,642.31,1.01,23.65,,737.41
 MSI,MSI,System1(단기),탈락,False,False,False,True,566.96,573.13,533.02,0.993,10.81,,
