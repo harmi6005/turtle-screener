@@ -105,7 +105,7 @@ PTC,PTC,System2(중장기),관심,False,False,False,True,196.99,197.15,195.6,0.9
 DGX,DGX,System1(단기),관심,False,False,False,True,271.84,274.88,260.46,0.991,4.82,,
 DGX,DGX,System2(중장기),관심,False,False,False,True,271.84,274.88,260.18,0.991,4.82,,
 RVTY,RVTY,System1(단기),관심,False,False,False,True,157.59,160.45,145.32,0.997,4.06,,
-ROL,ROL,System1(단기),관심,False,False,False,True,38.79,39.01,35.35,0.997,0.95,,
+ROL,ROL,System1(단기),확정,False,False,False,True,38.79,39.01,35.35,0.997,0.95,,39.05
 SBAC,SBAC,System1(단기),관심,False,False,False,True,189.39,193.6,177.56,0.996,4.54,,
 SNPS,SNPS,System1(단기),청산,False,False,True,False,415.53,485.13,416.03,0.87,19.03,,
 TPR,TPR,System1(단기),탈락,False,False,False,True,133.33,134.17,115.17,0.995,4.29,,
