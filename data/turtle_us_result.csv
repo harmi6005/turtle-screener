@@ -1,4 +1,4 @@
-﻿code,name,system,signal,entry_signal,fresh_entry_signal,exit_signal,watch_signal,close,n_high,n_low,n_high_ratio,atr,high,entry_price
+code,name,system,signal,entry_signal,fresh_entry_signal,exit_signal,watch_signal,close,n_high,n_low,n_high_ratio,atr,high,entry_price
 ABBV,ABBV,System1(단기),관심,False,False,False,True,294.61,295.2,275.78,0.999,5.49,,
 AMZN,AMZN,System1(단기),관심,False,False,False,True,273.34,275.6,245.56,0.996,6.17,,
 AMZN,AMZN,System2(중장기),관심,False,False,False,True,273.34,275.6,245.56,0.996,6.17,,
@@ -19,10 +19,10 @@ COR,COR,System1(단기),관심,False,False,False,True,366.46,367.04,344.62,1.0,7
 COR,COR,System2(중장기),관심,False,False,False,True,366.46,367.04,342.46,1.0,7.38,,
 SCHW,SCHW,System1(단기),관심,False,False,False,True,94.92,96.14,88.63,0.996,2.01,,
 CVX,CVX,System1(단기),관심,False,False,False,True,214.91,217.83,190.45,0.992,4.05,,
-CTAS,CTAS,System1(단기),진입,True,True,False,False,230.7,230.49,213.87,1.001,4.64,,
+CTAS,CTAS,System1(단기),확정,True,True,False,False,230.7,230.49,213.87,1.001,4.64,,230.68
 CTAS,CTAS,System2(중장기),관심,False,False,False,True,230.7,232.93,213.87,0.991,4.64,,
-CSCO,CSCO,System1(단기),진입,True,True,False,False,134.37,133.97,115.98,1.01,4.68,,
-CSCO,CSCO,System2(중장기),진입,True,True,False,False,134.37,133.97,96.94,1.01,4.68,,
+CSCO,CSCO,System1(단기),확정,True,True,False,False,134.37,133.97,115.98,1.01,4.68,,134.37
+CSCO,CSCO,System2(중장기),확정,True,True,False,False,134.37,133.97,96.94,1.01,4.68,,134.37
 CLX,CLX,System1(단기),청산,False,False,True,False,103.3,115.67,103.24,0.901,2.77,,
 CLX,CLX,System2(중장기),청산,False,False,True,False,103.3,115.67,103.24,0.901,2.77,,
 CMCSA,CMCSA,System1(단기),관심,False,False,False,True,27.51,27.69,24.94,0.997,0.81,,
@@ -61,7 +61,7 @@ HON,HON,System2(중장기),관심,False,False,False,True,235.04,238.45,212.97,0.
 HWM,HWM,System1(단기),관심,False,False,False,True,247.89,250.37,232.49,0.998,6.05,,
 HWM,HWM,System2(중장기),관심,False,False,False,True,247.89,250.37,217.33,0.998,6.05,,
 HPQ,HPQ,System1(단기),관심,False,False,False,True,32.74,33.35,26.7,0.99,1.23,,
-HUM,HUM,System1(단기),진입,True,True,False,False,442.64,442.17,399.19,1.005,15.07,,
+HUM,HUM,System1(단기),확정,True,True,False,False,442.64,442.17,399.19,1.005,15.07,,442.58
 HII,HII,System1(단기),관심,False,False,False,True,322.2,325.5,289.07,0.994,7.51,,
 HII,HII,System2(중장기),관심,False,False,False,True,322.2,326.21,289.07,0.991,7.51,,
 IDXX,IDXX,System1(단기),관심,False,False,False,True,727.29,735.0,684.0,0.994,13.77,,
@@ -85,7 +85,7 @@ MLM,MLM,System1(단기),관심,False,False,False,True,564.45,569.98,532.15,0.997
 MLM,MLM,System2(중장기),관심,False,False,False,True,564.45,570.75,528.17,0.996,13.98,,
 MA,MA,System1(단기),관심,False,False,False,True,683.94,686.0,631.25,0.998,10.94,,
 MA,MA,System2(중장기),관심,False,False,False,True,683.94,686.0,631.25,0.998,10.94,,
-MCK,MCK,System1(단기),진입,True,True,False,False,1103.5,1102.94,1013.14,1.001,20.02,,
+MCK,MCK,System1(단기),확정,True,True,False,False,1103.5,1102.94,1013.14,1.001,20.02,,1104.22
 MCHP,MCHP,System1(단기),관심,False,False,False,True,67.29,68.35,56.58,0.995,2.94,,
 MU,MU,System1(단기),청산,False,False,True,False,712.72,876.83,725.32,0.852,52.87,,
 MAA,MAA,System1(단기),관심,False,False,False,True,122.29,123.8,115.09,0.992,1.86,,
@@ -109,8 +109,8 @@ ROL,ROL,System1(단기),관심,False,False,False,True,38.79,39.01,35.35,0.997,0.
 SBAC,SBAC,System1(단기),관심,False,False,False,True,189.39,193.6,177.56,0.996,4.54,,
 SNPS,SNPS,System1(단기),청산,False,False,True,False,415.53,485.13,416.03,0.87,19.03,,
 TPR,TPR,System1(단기),관심,False,False,False,True,133.33,134.17,115.17,0.995,4.29,,
-TRGP,TRGP,System1(단기),진입,True,True,False,False,318.88,318.63,288.1,1.001,7.96,,
-TRGP,TRGP,System2(중장기),진입,True,True,False,False,318.88,318.63,283.71,1.001,7.96,,
+TRGP,TRGP,System1(단기),확정,True,True,False,False,318.88,318.63,288.1,1.001,7.96,,318.86
+TRGP,TRGP,System2(중장기),확정,True,True,False,False,318.88,318.63,283.71,1.001,7.96,,318.86
 TEL,TEL,System1(단기),관심,False,False,False,True,218.92,221.72,198.24,0.994,6.11,,
 TMO,TMO,System1(단기),관심,False,False,False,True,726.8,729.68,651.91,0.998,17.35,,
 TMO,TMO,System2(중장기),관심,False,False,False,True,726.8,729.68,651.91,0.998,17.35,,
@@ -123,7 +123,7 @@ TSN,TSN,System1(단기),관심,False,False,False,True,64.49,64.98,61.96,0.994,1.
 TSN,TSN,System2(중장기),관심,False,False,False,True,64.49,65.21,61.17,0.99,1.29,,
 UDR,UDR,System1(단기),관심,False,False,False,True,38.36,38.83,36.38,0.991,0.57,,
 UDR,UDR,System2(중장기),관심,False,False,False,True,38.36,38.83,35.53,0.991,0.57,,
-VLO,VLO,System1(단기),진입,True,True,False,False,375.74,374.95,322.64,1.008,11.22,,
+VLO,VLO,System1(단기),확정,True,True,False,False,375.74,374.95,322.64,1.008,11.22,,375.69
 VTR,VTR,System1(단기),관심,False,False,False,True,91.94,93.48,85.63,0.998,1.81,,
 VTR,VTR,System2(중장기),관심,False,False,False,True,91.94,93.48,85.63,0.998,1.81,,
 VRSK,VRSK,System1(단기),관심,False,False,False,True,213.73,216.36,203.06,0.997,5.43,,
