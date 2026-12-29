@@ -1,5 +1,5 @@
 code,name,system,signal,entry_signal,fresh_entry_signal,exit_signal,watch_signal,close,n_high,n_low,n_high_ratio,atr,high,entry_price
-ABBV,ABBV,System1(단기),관심,False,False,False,True,294.61,295.2,275.78,0.999,5.49,,
+ABBV,ABBV,System1(단기),확정,False,False,False,True,294.61,295.2,275.78,0.999,5.49,,295.2
 AMZN,AMZN,System1(단기),관심,False,False,False,True,273.34,275.6,245.56,0.996,6.17,,
 AMZN,AMZN,System2(중장기),관심,False,False,False,True,273.34,275.6,245.56,0.996,6.17,,
 T,T,System1(단기),관심,False,False,False,True,24.46,24.69,21.99,0.993,0.54,,
@@ -15,8 +15,8 @@ CAH,CAH,System1(단기),관심,False,False,False,True,282.26,284.36,260.28,0.993
 CBRE,CBRE,System1(단기),관심,False,False,False,True,138.7,141.34,128.74,0.994,3.3,,
 CDW,CDW,System1(단기),관심,False,False,False,True,187.82,191.35,165.0,0.99,6.35,,
 CDW,CDW,System2(중장기),관심,False,False,False,True,187.82,191.35,165.0,0.99,6.35,,
-COR,COR,System1(단기),관심,False,False,False,True,366.46,367.04,344.62,1.0,7.38,,
-COR,COR,System2(중장기),관심,False,False,False,True,366.46,367.04,342.46,1.0,7.38,,
+COR,COR,System1(단기),확정,False,False,False,True,366.46,367.04,344.62,1.0,7.38,,367.1
+COR,COR,System2(중장기),확정,False,False,False,True,366.46,367.04,342.46,1.0,7.38,,367.1
 SCHW,SCHW,System1(단기),관심,False,False,False,True,94.92,96.14,88.63,0.996,2.01,,
 CVX,CVX,System1(단기),관심,False,False,False,True,214.91,217.83,190.45,0.992,4.05,,
 CTAS,CTAS,System1(단기),확정,True,True,False,False,230.7,230.49,213.87,1.001,4.64,,230.68
