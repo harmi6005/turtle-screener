@@ -39,7 +39,7 @@ DG,DG,System1(단기),관심,False,False,False,True,142.77,145.08,135.32,0.994,4
 DG,DG,System2(중장기),관심,False,False,False,True,142.77,145.08,126.71,0.994,4.3,,
 EIX,EIX,System1(단기),관심,False,False,False,True,64.99,65.29,60.6,0.995,1.29,,
 EIX,EIX,System2(중장기),관심,False,False,False,True,64.99,65.29,60.6,0.995,1.29,,
-ELV,ELV,System1(단기),관심,False,False,False,True,392.98,394.65,345.01,0.999,10.17,,
+ELV,ELV,System1(단기),확정,False,False,False,True,392.98,394.65,345.01,0.999,10.17,,394.67
 ESS,ESS,System1(단기),관심,False,False,False,True,279.96,283.24,268.0,0.994,4.2,,
 EL,EL,System1(단기),청산,False,False,True,False,101.51,118.58,101.76,0.861,3.07,,
 EL,EL,System2(중장기),청산,False,False,True,False,101.51,118.58,101.76,0.861,3.07,,
