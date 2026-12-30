@@ -4,7 +4,7 @@ AMZN,AMZN,System1(단기),관심,False,False,False,True,273.34,275.6,245.56,0.99
 AMZN,AMZN,System2(중장기),관심,False,False,False,True,273.34,275.6,245.56,0.996,6.17,,
 T,T,System1(단기),탈락,False,False,False,True,24.46,24.69,21.99,0.993,0.54,,
 T,T,System2(중장기),탈락,False,False,False,True,24.46,24.69,21.76,0.993,0.54,,
-BRK-B,BRK-B,System1(단기),관심,False,False,False,True,589.84,591.53,549.59,0.998,7.54,,
+BRK-B,BRK-B,System1(단기),확정,False,False,False,True,589.84,591.53,549.59,0.998,7.54,,591.79
 BSX,BSX,System1(단기),탈락,False,False,False,True,46.49,47.21,43.94,0.993,1.25,,
 BSX,BSX,System2(중장기),탈락,False,False,False,True,46.49,47.21,42.56,0.993,1.25,,
 BR,BR,System1(단기),탈락,False,False,False,True,197.08,199.9,186.0,0.994,4.66,,
@@ -62,7 +62,7 @@ HWM,HWM,System1(단기),관심,False,False,False,True,247.89,250.37,232.49,0.998
 HWM,HWM,System2(중장기),관심,False,False,False,True,247.89,250.37,217.33,0.998,6.05,,
 HPQ,HPQ,System1(단기),탈락,False,False,False,True,32.74,33.35,26.7,0.99,1.23,,
 HUM,HUM,System1(단기),확정,True,True,False,False,442.64,442.17,399.19,1.005,15.07,,442.58
-HII,HII,System1(단기),관심,False,False,False,True,322.2,325.5,289.07,0.994,7.51,,
+HII,HII,System1(단기),확정,False,False,False,True,322.2,325.5,289.07,0.994,7.51,,325.89
 HII,HII,System2(중장기),관심,False,False,False,True,322.2,326.21,289.07,0.991,7.51,,
 IDXX,IDXX,System1(단기),관심,False,False,False,True,727.29,735.0,684.0,0.994,13.77,,
 IDXX,IDXX,System2(중장기),관심,False,False,False,True,727.29,735.0,684.0,0.994,13.77,,
@@ -130,8 +130,8 @@ VRSK,VRSK,System1(단기),관심,False,False,False,True,213.73,216.36,203.06,0.9
 VRSK,VRSK,System2(중장기),관심,False,False,False,True,213.73,216.36,196.02,0.997,5.43,,
 VZ,VZ,System1(단기),관심,False,False,False,True,51.43,51.68,47.22,0.997,0.93,,
 VZ,VZ,System2(중장기),관심,False,False,False,True,51.43,51.68,46.33,0.997,0.93,,
-V,V,System1(단기),관심,False,False,False,True,446.26,448.63,412.56,0.998,6.88,,
-V,V,System2(중장기),관심,False,False,False,True,446.26,448.63,412.56,0.998,6.88,,
+V,V,System1(단기),탈락,False,False,False,True,446.26,448.63,412.56,0.998,6.88,,
+V,V,System2(중장기),탈락,False,False,False,True,446.26,448.63,412.56,0.998,6.88,,
 VMRK,VMRK,System1(단기),관심,False,False,False,True,68.12,68.79,65.12,0.996,1.05,,
 VMRK,VMRK,System2(중장기),관심,False,False,False,True,68.12,68.79,63.83,0.996,1.05,,
 DIS,DIS,System1(단기),관심,False,False,False,True,135.45,136.64,123.59,0.993,2.42,,
