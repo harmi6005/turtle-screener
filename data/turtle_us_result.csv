@@ -45,8 +45,8 @@ EL,EL,System1(단기),청산,False,False,True,False,101.51,118.58,101.76,0.861,3
 EL,EL,System2(중장기),청산,False,False,True,False,101.51,118.58,101.76,0.861,3.07,,
 FOXA,FOXA,System1(단기),탈락,False,False,False,True,73.79,74.41,67.83,0.998,1.82,,
 FOXA,FOXA,System2(중장기),탈락,False,False,False,True,73.79,74.41,64.24,0.998,1.82,,
-FOX,FOX,System1(단기),관심,False,False,False,True,65.79,66.4,60.58,0.995,1.57,,
-FOX,FOX,System2(중장기),관심,False,False,False,True,65.79,66.4,57.45,0.995,1.57,,
+FOX,FOX,System1(단기),확정,False,False,False,True,65.79,66.4,60.58,0.995,1.57,,66.49
+FOX,FOX,System2(중장기),확정,False,False,False,True,65.79,66.4,57.45,0.995,1.57,,66.49
 GE,GE,System1(단기),탈락,False,False,False,True,353.27,361.14,319.66,0.993,8.69,,
 GE,GE,System2(중장기),탈락,False,False,False,True,353.27,361.14,319.66,0.993,8.69,,
 GNRC,GNRC,System1(단기),탈락,False,False,False,True,238.38,244.25,203.88,0.998,10.3,,
@@ -82,7 +82,7 @@ LYV,LYV,System1(단기),탈락,False,False,False,True,194.05,198.03,187.0,0.994,
 LYV,LYV,System2(중장기),탈락,False,False,False,True,194.05,198.03,180.66,0.994,4.04,,
 LMT,LMT,System1(단기),탈락,False,False,False,True,626.46,634.54,570.26,0.993,13.1,,
 MLM,MLM,System1(단기),관심,False,False,False,True,564.45,569.98,532.15,0.997,13.98,,
-MLM,MLM,System2(중장기),관심,False,False,False,True,564.45,570.75,528.17,0.996,13.98,,
+MLM,MLM,System2(중장기),탈락,False,False,False,True,564.45,570.75,528.17,0.996,13.98,,
 MA,MA,System1(단기),관심,False,False,False,True,683.94,686.0,631.25,0.998,10.94,,
 MA,MA,System2(중장기),관심,False,False,False,True,683.94,686.0,631.25,0.998,10.94,,
 MCK,MCK,System1(단기),확정,True,True,False,False,1103.5,1102.94,1013.14,1.001,20.02,,1104.22
@@ -119,7 +119,7 @@ TKO,TKO,System2(중장기),탈락,False,False,False,True,221.9,227.64,190.75,0.9
 TDG,TDG,System1(단기),관심,False,False,False,True,1299.03,1307.31,1220.19,0.999,26.31,,
 TDG,TDG,System2(중장기),관심,False,False,False,True,1299.03,1307.31,1162.89,0.999,26.31,,
 TRMB,TRMB,System1(단기),탈락,False,False,False,True,57.22,58.33,51.56,0.992,1.44,,
-TSN,TSN,System1(단기),관심,False,False,False,True,64.49,64.98,61.96,0.994,1.29,,
+TSN,TSN,System1(단기),확정,False,False,False,True,64.49,64.98,61.96,0.994,1.29,,65.02
 TSN,TSN,System2(중장기),탈락,False,False,False,True,64.49,65.21,61.17,0.99,1.29,,
 UDR,UDR,System1(단기),탈락,False,False,False,True,38.36,38.83,36.38,0.991,0.57,,
 UDR,UDR,System2(중장기),탈락,False,False,False,True,38.36,38.83,35.53,0.991,0.57,,
