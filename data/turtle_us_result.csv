@@ -1,4 +1,4 @@
-﻿code,name,system,signal,entry_signal,fresh_entry_signal,exit_signal,watch_signal,close,n_high,n_low,n_high_ratio,atr,high,entry_price
+code,name,system,signal,entry_signal,fresh_entry_signal,exit_signal,watch_signal,close,n_high,n_low,n_high_ratio,atr,high,entry_price
 A,A,System1(단기),관심,False,False,False,True,184.88,188.14,173.55,0.992,3.71,,
 AMZN,AMZN,System1(단기),관심,False,False,False,True,273.38,275.6,245.56,0.999,5.71,,
 AMZN,AMZN,System2(중장기),관심,False,False,False,True,273.38,275.6,245.56,0.999,5.71,,
@@ -8,7 +8,7 @@ APP,APP,System1(단기),관심,False,False,False,True,497.32,509.68,426.13,0.994
 APP,APP,System2(중장기),관심,False,False,False,True,497.32,509.68,378.0,0.994,22.75,,
 ADP,ADP,System1(단기),관심,False,False,False,True,322.12,325.25,294.51,0.993,6.15,,
 ADP,ADP,System2(중장기),관심,False,False,False,True,322.12,325.25,294.51,0.993,6.15,,
-BRK-B,BRK-B,System1(단기),진입,True,True,False,False,591.59,591.53,549.59,1.002,7.55,,
+BRK-B,BRK-B,System1(단기),확정,True,True,False,False,591.59,591.53,549.59,1.002,7.55,,591.89
 BRK-B,BRK-B,System2(중장기),관심,False,False,False,True,591.59,596.92,549.59,0.993,7.55,,
 BIIB,BIIB,System1(단기),관심,False,False,False,True,305.16,310.84,288.32,0.995,9.78,,
 BIIB,BIIB,System2(중장기),관심,False,False,False,True,305.16,310.84,255.19,0.995,9.78,,
