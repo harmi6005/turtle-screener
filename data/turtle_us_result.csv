@@ -63,7 +63,7 @@ HWM,HWM,System2(중장기),관심,False,False,False,True,247.89,250.37,217.33,0.
 HPQ,HPQ,System1(단기),탈락,False,False,False,True,32.74,33.35,26.7,0.99,1.23,,
 HUM,HUM,System1(단기),확정,True,True,False,False,442.64,442.17,399.19,1.005,15.07,,442.58
 HII,HII,System1(단기),확정,False,False,False,True,322.2,325.5,289.07,0.994,7.51,,325.89
-HII,HII,System2(중장기),관심,False,False,False,True,322.2,326.21,289.07,0.991,7.51,,
+HII,HII,System2(중장기),탈락,False,False,False,True,322.2,326.21,289.07,0.991,7.51,,
 IDXX,IDXX,System1(단기),관심,False,False,False,True,727.29,735.0,684.0,0.994,13.77,,
 IDXX,IDXX,System2(중장기),관심,False,False,False,True,727.29,735.0,684.0,0.994,13.77,,
 INCY,INCY,System1(단기),청산,False,False,True,False,114.44,125.41,113.0,0.913,3.47,,
