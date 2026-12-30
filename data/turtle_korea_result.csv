@@ -1,5 +1,5 @@
 ﻿code,name,system,signal,entry_signal,fresh_entry_signal,exit_signal,watch_signal,close,n_high,n_low,n_high_ratio,atr,high,entry_price
-000020,동화약품,System1(단기),관심,False,False,False,True,5230.0,5300.0,5040.0,0.991,130.75,,
+000020,동화약품,System1(단기),탈락,False,False,False,True,5230.0,5300.0,5040.0,0.991,130.75,,
 000087,하이트진로2우B,System1(단기),청산,False,False,True,False,11880.0,12360.0,11920.0,0.976,180.5,,
 000087,하이트진로2우B,System2(중장기),청산,False,False,True,False,11880.0,12530.0,11870.0,0.962,180.5,,
 000140,하이트진로홀딩스,System1(단기),청산,False,False,True,False,7480.0,8500.0,7470.0,0.913,248.5,,
